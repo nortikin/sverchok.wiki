@@ -1,4 +1,4 @@
-[Online documentation](http://nikitron.cc.ua/sverch/html/main.html) contains comprehensive (mostly) up-to-date documentation for the majority of nodes. This is a perpetual work in progress. Docs can also be downloaded as a 
+[Online documentation](http://nikitron.cc.ua/sverch/html/main.html) contains comprehensive (mostly) up-to-date documentation for the majority of nodes. This is a perpetual work in progress.
 
 [Offline documentation](http://nikitron.cc.ua/sverch/docs.tar) is available as a downloadable _tar_ file.
 
