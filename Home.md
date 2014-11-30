@@ -2,7 +2,7 @@
 
 [Offline documentation](http://nikitron.cc.ua/sverch/docs.tar) is available as a downloadable _tar_ file.
 
-[wiki](http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Nodes/Sverchok) wiki.blender.org, not updated frequently
+[wiki.blender.org/Extensions/sverchok](http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Nodes/Sverchok) is not updated frequently, but might be of some interest.
 
 [home Russian](http://nikitron.cc.ua/sverchok_ru.html) / [home English](http://nikitron.cc.ua/sverchok_en.html)  
 Sverchok home with Russian and English content.
