@@ -7,4 +7,3 @@
 [home Russian](http://nikitron.cc.ua/sverchok_ru.html) / [home English](http://nikitron.cc.ua/sverchok_en.html)  
 Sverchok home with Russian and English content.
 
-[BlenderArtists thread](http://www.blenderartists.org/forum/showthread.php?272679-Addon-WIP-Sverchok-parametric-tool-for-architects/)
