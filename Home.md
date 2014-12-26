@@ -7,3 +7,5 @@
 [home Russian](http://nikitron.cc.ua/sverchok_ru.html) / [home English](http://nikitron.cc.ua/sverchok_en.html)  
 Sverchok home with Russian and English content.
 
+google plus page : https://plus.google.com/communities/113245231013159497850
+vk page : https://vk.com/club35076122
