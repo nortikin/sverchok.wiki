@@ -1,4 +1,4 @@
-[github page: nortikin.github.io/sverchok/](http://nortikin.github.io/sverchok/)
+github page: [nortikin.github.io/sverchok/](http://nortikin.github.io/sverchok/)
 
 [Online documentation](http://nikitron.cc.ua/sverch/html/main.html) contains comprehensive (mostly) up-to-date documentation for the majority of nodes. This is a perpetual work in progress. If you find mistakes or think any of the reference is incomplete then feel free to make a new issue on the issue tracker and one of us will review and update the doc at our earliest convenience.
 
