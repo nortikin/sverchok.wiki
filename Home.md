@@ -1,7 +1,7 @@
 [home Russian](http://nikitron.cc.ua/sverchok_ru.html) / [home English](http://nikitron.cc.ua/sverchok_en.html)  
 Sverchok Site with Russian and English content.
 
-github page: [nortikin.github.io/sverchok/](http://nortikin.github.io/sverchok/) (This page is a work in progress)
+github page: [nortikin.github.io/sverchok/](http://nortikin.github.io/sverchok/) (This page is a work in progress, has css issues / fonts / layouts. experiments)
 
 [Online documentation](http://nikitron.cc.ua/sverch/html/main.html) contains comprehensive (mostly) up-to-date documentation for the majority of nodes. This is a perpetual work in progress. If you find mistakes or think any of the reference is incomplete then feel free to make a new issue on the issue tracker and one of us will review and update the doc at our earliest convenience.
 
