@@ -8,6 +8,6 @@ Sverchok Site with Russian and English content.
 [wiki.blender.org/Extensions/sverchok](http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Nodes/Sverchok) is not updated frequently, but might be of some interest.
 
 google plus page : https://plus.google.com/communities/113245231013159497850  
-vk page : https://vk.com/club35076122
+vk page : http://vk.com/public35076122
 
 github page: [nortikin.github.io/sverchok/](http://nortikin.github.io/sverchok/) (This page is a work in progress, has css issues / fonts / layouts. experiments)
