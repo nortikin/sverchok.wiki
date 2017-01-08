@@ -5,7 +5,7 @@ place the index here
 ### Nature of recode/node
 
 1. VECTORS
-    - [1.1 properties of a Vector](vectors_1_1) 
+    - [1.1 Properties of a Vector](vectors_1_1) 
     - 1.11
 2. FORCES
 3. OSCILLATION
