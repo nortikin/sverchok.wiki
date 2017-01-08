@@ -5,7 +5,8 @@ place the index here
 ### Nature of recode/node
 
 1. VECTORS
-    - 1.1 -> 1.11
+    - [1.1](vectors_1_1) 
+    - 1.11
 2. FORCES
 3. OSCILLATION
 4. PARTICLE SYSTEMS
