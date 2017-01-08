@@ -1,6 +1,6 @@
 ## A Sverchok recode of the Nature of Code series.
 
-place the index here
+http://natureofcode.com/book/introduction/ follow along in processing.
 
 ### Nature of recode/node
 
