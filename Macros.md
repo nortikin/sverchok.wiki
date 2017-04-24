@@ -1,5 +1,3 @@
-### Macros!
-
 Macros as bits of code that you wish to execute often.
 
 
