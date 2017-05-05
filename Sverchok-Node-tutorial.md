@@ -107,3 +107,13 @@ This is the name as it will appear in menus and on the node's header when it's f
 ##### bl_icon
 
 This is used to display a node icon in the shift+A menu. There's also a `sv_icon` implemented for custom icons (but for a different topic)
+
+##### sv_init  (function)
+
+This function is used to setup the initial state of a node. This is where you add the default sockets and their properties. This is where we tell a socket to appear as a slider. To better get an idea of what it's used for do a search for this function in the Sverchok repository.
+
+##### draw_buttons
+
+This is where we add any custom UI (sliders/buttons/enumerators), this is like the `draw` function of a panel. The single most helpful resource for UI coding in bpy is still the [cookbook](https://wiki.blender.org/index.php/Dev:Py/Scripts/Cookbook/Code_snippets/Interface)
+
+##### 
