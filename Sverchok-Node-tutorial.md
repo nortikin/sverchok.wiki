@@ -85,7 +85,7 @@ class option1(bpy.types.Node, SverchCustomTreeNode):
 ```
 ##### class name
 
-A small (but significant) implementation detail of Sverchok is that name of the Node class should be identical to the `bl_idname` of the node class. This simplified a few things for development. This class name should start with a prefix `Sv` and contain only alphanumeric characters. Something like 'SvMyFirstNode' would be fine.
+A small (but significant) implementation detail of Sverchok is that name of the Node class should be identical to the `bl_idname` of the node class. This simplified a few things for development. This class name should start with a prefix `Sv` and contain only alphanumeric characters. Something like 'SvMyFirstNode' would be fine. If you want to automatically make the node available upon stardup then this classname must be added to the `index.md` file in the correct category.
 
 ##### docstring
 
