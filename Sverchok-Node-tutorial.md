@@ -108,12 +108,18 @@ This is the name as it will appear in menus and on the node's header when it's f
 
 This is used to display a node icon in the shift+A menu. There's also a `sv_icon` implemented for custom icons (but for a different topic)
 
-##### sv_init  (function)
+##### def sv_init
 
 This function is used to setup the initial state of a node. This is where you add the default sockets and their properties. This is where we tell a socket to appear as a slider. To better get an idea of what it's used for do a search for this function in the Sverchok repository.
 
-##### draw_buttons
+##### def draw_buttons
 
-This is where we add any custom UI (sliders/buttons/enumerators), this is like the `draw` function of a panel. The single most helpful resource for UI coding in bpy is still the [cookbook](https://wiki.blender.org/index.php/Dev:Py/Scripts/Cookbook/Code_snippets/Interface)
+This is where we add any custom UI (sliders/buttons/enumerators), this is like the `draw` function of a panel. The single most helpful resource for UI coding in bpy is still the [cookbook](https://wiki.blender.org/index.php/Dev:Py/Scripts/Cookbook/Code_snippets/Interface) . This function can be called many times a second so avoid doing intense computation inside it. This function is for nothing other than drawing the current state of the node, it isn't for updating node properties.
 
-##### 
+##### def process
+
+This function is called whenever the node is told to update. It's where we get the content of the input sockets, and set the output of the output sockets. This function is sometimes big..and sometimes merely a few lines - you should look at existing nodes to get a feel for what to put in there.
+
+### def register / def unregister
+
+These function are called when you first `register` the node or `unregister` when you hit f8 or disable Sverchok.
