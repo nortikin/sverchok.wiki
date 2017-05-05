@@ -8,7 +8,7 @@ Sverchok Site with Russian and English content.
 [google plus page](https://plus.google.com/communities/113245231013159497850)  
 [vk page](http://vk.com/public35076122)
 
-github page: [nortikin.github.io/sverchok/](http://nortikin.github.io/sverchok/) (This page is a work in progress, has css issues / fonts / layouts. experiments)
+github page: [nortikin.github.io/sverchok/](http://nortikin.github.io/sverchok/) 
 
 ### Learn Sverchok by recoding Dan Shiffman's 'Nature of Code'.
 
