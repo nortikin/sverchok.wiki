@@ -91,7 +91,7 @@ A small (but significant) implementation detail of Sverchok is that name of the 
 
 ##### docstring
 
-This is a single or multi line string comment starting on the first line inside a class, this is commonly used in python help [create documentation automatically](https://www.python.org/dev/peps/pep-0257/) (we don't use it for that, but we could eventually). In Sverchok this docstring can be used to add a trigger / keyword to the extended search feature.
+This is a single or multi line string comment starting on the first line inside a class, this is commonly used in python to help [create documentation automatically from class code](https://www.python.org/dev/peps/pep-0257/) (we don't use it for that, but we could eventually). In Sverchok this docstring can be used to add a trigger / keyword to the extended search feature.
 
 ```python
 ''' mv show matrices /// this is ignored '''
