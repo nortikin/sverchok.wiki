@@ -138,11 +138,11 @@ These function are called when you first `register` the node or `unregister` whe
 
 ## Details
 
-I'll say this again, the best place to look for objective information about this is to read the code of existing nodes. Start with simpler nodes. Anyone who has contributed to Sverchok has been able to understand the boilerplate stuff mentioned above, most of the problems have come from being unfamiliar with Python. Having said that, there are a few things that might be helpful to explain.
+I'll say this again, the best place to look for objective information about this is to read the code of existing nodes. Start with simpler nodes. Anyone who has contributed to Sverchok has been able to understand the boilerplate stuff mentioned above, most of the problems have come from being unfamiliar with Python. Having said that, there are a few things that might be helpful to explain. 
 
 #### getting data from sockets / setting data on sockets
 
-You can reference a socket by index or name, you'll see we use both.
+You can reference a socket by index or name, you'll see we use either. Use whatever is most convenient for you.
 
 ##### inputs
 ```python
@@ -159,3 +159,18 @@ You can reference a socket by index or name, you'll see we use both.
 
     socket.sv_set(data)
 ```
+
+#### data with layers / nested data
+
+We often pass around multiple lists inside a socket stream, like `[list1, list2, list3]`, each list can have a different length but should carry comparable data at the lowest level. For example: don't pass edges and polygons in a single socket stream. Pass either edges or polygons, but never both in one socket.
+
+The main confusion we've seen people face is the nestedness of the input socket data, you can narrow down the level of nestedness by indexing:
+
+```python
+    data = socket_verts.sv_get()         # don't unwrap  (level 0)
+    data = socket_verts.sv_get()[0]      # take first element  (level 1)
+    data = socket_verts.sv_get()[0][0]   # take first element of first element.  (level 2)
+```
+
+![img](https://cloud.githubusercontent.com/assets/619340/23399114/639cdc34-fd9f-11e6-8aa2-0238f2020373.png)
+
