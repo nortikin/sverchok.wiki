@@ -59,7 +59,7 @@ from sverchok.node_tree import SverchCustomTreeNode
 from sverchok.data_structure import updateNode
 ```
 
-- You need to import `bpy` because we use _bpy.props_ and _bpy.types_
+- You need to import `bpy` because we use always use _bpy.types.Node_ and often use _bpy.props_
 - The Sverchok imports are needed for the availability of common Sverchok functions. The `updateNode` function in particular is needed to trigger updates on the node when you adjust the value of a slider. Look at the definition of `SverchCustomTreeNode` in [node_tree.py](https://github.com/nortikin/sverchok/blob/master/node_tree.py) to see what that is.
 - You are free to import any other useful module in that section.
 
