@@ -133,6 +133,9 @@ def unregister():
     bpy.utils.unregister_class(SvMyFirstNode)
 ```
 
+
+These function are called when you first `register` the node or `unregister` when you hit f8 or disable Sverchok.
+
 ## Details
 
 I'll say this again, the best place to look for objective information about this is to read the code of existing nodes. Start with simpler nodes. Anyone who has contributed to Sverchok has been able to understand the boilerplate stuff mentioned above, most of the problems have come from being unfamiliar with Python. Having said that, there are a few things that might be helpful to explain.
@@ -156,7 +159,3 @@ You can reference a socket by index or name, you'll see we use both.
 
     socket.sv_set(data)
 ```
-
-
-
-These function are called when you first `register` the node or `unregister` when you hit f8 or disable Sverchok.
