@@ -122,6 +122,8 @@ This is where we add any custom UI (sliders/buttons/enumerators), this is like t
 
 This function is called whenever the node is told to update. It's where we get the content of the input sockets, and set the output of the output sockets. This function is sometimes big..and sometimes merely a few lines - you should look at existing nodes to get a feel for what to put in there.
 
+Usually this function is where you _generate data_ or _modify incoming data_. You can call other functions from the process function, and you should be doing that if you feel your process function is getting too long. 80 lines long should be more than enough for most nodes, anything above that and you should be thinking about a more modular approach to code.
+
 ### def register / def unregister
 
 ```python
