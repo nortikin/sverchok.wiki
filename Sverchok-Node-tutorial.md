@@ -104,3 +104,6 @@ This is the unique identifier for a node type, like a post code for a home.
 
 This is the name as it will appear in menus and on the node's header when it's first added to a node tree. Keep this short.
 
+##### bl_icon
+
+This is used to display a node icon in the shift+A menu. There's also a `sv_icon` implemented for custom icons (but for a different topic)
