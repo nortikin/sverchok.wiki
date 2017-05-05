@@ -142,7 +142,7 @@ I'll say this again, the best place to look for objective information about this
 
 #### getting data from sockets / setting data on sockets
 
-You can reference a socket by index or name, you'll see we use either. Use whatever is most convenient for you.
+You can reference a socket by index or name, you'll see we use whatever is convenient.
 
 ##### inputs
 ```python
