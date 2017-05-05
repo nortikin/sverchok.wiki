@@ -19,8 +19,3 @@ I call this project 'Nature of Node' or 'Nature of recode'. A decentralized atte
 
 
 
-
-
-### old docs
-
-[wiki.blender.org/Extensions/sverchok](http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Nodes/Sverchok) is not updated frequently, but might be of some interest.
