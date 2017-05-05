@@ -94,7 +94,7 @@ This is a single or multi line string comment on the first line inside a class, 
 ```python
 ''' mv show matrices /// this is ignored '''
 ```
-In the Node Search menu, anything trailing the `///` is ignored, but anything before it is included in the search results. So if it type `mv` then nodes that have two two letters in sequence in their docstring will be returned early. Most nodes do not yet implement this feature.
+In the Node Search menu, anything trailing the `///` is ignored, but anything before it is included in the search results. So if I type `mv` into the search box then nodes that have those two letters in sequence in their docstring will be returned early. Most nodes do not yet implement this feature.
 
 ##### bl_idname
 
