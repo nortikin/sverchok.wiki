@@ -94,7 +94,7 @@ A small (but significant) implementation detail of Sverchok is that name of the 
 This is a single or multi line string comment starting on the first line inside a class, this is commonly used in python to help [create documentation automatically from class code](https://www.python.org/dev/peps/pep-0257/) (we don't use it for that, but we could eventually). In Sverchok this docstring can be used to add a trigger / keyword to the extended search feature.
 
 ```python
-''' mv show matrices /// this is ignored '''
+''' mv - View Matrices /// this is ignored '''
 ```
 In the Node Search menu, anything trailing the `///` is ignored, but anything before it is included in the search results. So if I type `mv` into the search box then nodes that have those two letters in sequence in their docstring will be returned early. Most nodes do not yet implement this feature. Matrix Viewer does, see:
 
