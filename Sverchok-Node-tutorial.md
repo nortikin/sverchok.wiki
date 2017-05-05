@@ -65,4 +65,42 @@ from sverchok.data_structure import updateNode
    - `SverchCustomTreeNode`'s definition can be found in [node_tree.py](https://github.com/nortikin/sverchok/blob/master/node_tree.py) adds a `poll` and several utility functions to the node class.
 - You are free to import any other useful module in that section.
 
+#### Node Class
+
+```python
+class option1(bpy.types.Node, SverchCustomTreeNode):
+    ''' docstring '''
+    bl_idname = 'option1'
+    bl_label = 'name shown in menu'
+    bl_icon = 'GREASEPENCIL'
+
+    def sv_init(self, context):
+        ...
+
+    def draw_buttons(self, context, layout):
+        ...
+
+    def process(self):
+        ...
+```
+##### class name
+
+A small (but significant) implementation detail of Sverchok is that name of the Node class should be identical to the `bl_idname` of the node class. This simplified a few things for development. This class name should start with a prefix `Sv` and contain only alphanumeric characters. Something like 'SvMyFirstNode' would be fine.
+
+##### docstring
+
+This is a single or multi line string comment on the first line inside a class, this is commonly used to automated documentation systems to display information about a class. In Sverchok this docstring can be used to add a trigger / keyword to the extended search feature.
+
+```python
+""" mv show matrices /// this is ignored"
+```
+In the Node Search menu, anything trailing the `///` is ignored, but anything before it is included in the search results. So if it type `mv` then nodes that have two two letters in sequence in their docstring will be returned early. Most nodes do not yet implement this feature.
+
+##### bl_idname
+
+This is the unique identifier for a node type, like a post code for a home.
+
+##### bl_label
+
+This is the name as it will appear in menus and on the node's header when it's first added to a node tree. Keep this short.
 
