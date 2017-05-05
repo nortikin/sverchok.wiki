@@ -18,9 +18,9 @@ import bpy
 from sverchok.node_tree import SverchCustomTreeNode
 from sverchok.data_structure import updateNode
 
-class option1(bpy.types.Node, SverchCustomTreeNode):
+class SvMyFirstNode(bpy.types.Node, SverchCustomTreeNode):
     ''' docstring '''
-    bl_idname = 'option1'
+    bl_idname = 'SvMyFirstNode'
     bl_label = 'name shown in menu'
     bl_icon = 'GREASEPENCIL'
 
@@ -35,11 +35,11 @@ class option1(bpy.types.Node, SverchCustomTreeNode):
 
 
 def register():
-    bpy.utils.register_class(option1)
+    bpy.utils.register_class(SvMyFirstNode)
 
 
 def unregister():
-    bpy.utils.unregister_class(option1)
+    bpy.utils.unregister_class(SvMyFirstNode)
 ```
 
 ### let's discuss these one by one
@@ -68,9 +68,9 @@ from sverchok.data_structure import updateNode
 #### Node Class
 
 ```python
-class option1(bpy.types.Node, SverchCustomTreeNode):
+class SvMyFirstNode(bpy.types.Node, SverchCustomTreeNode):
     ''' docstring '''
-    bl_idname = 'option1'
+    bl_idname = 'SvMyFirstNode'
     bl_label = 'name shown in menu'
     bl_icon = 'GREASEPENCIL'
 
@@ -85,7 +85,7 @@ class option1(bpy.types.Node, SverchCustomTreeNode):
 ```
 ##### class name
 
-A small (but significant) implementation detail of Sverchok is that name of the Node class should be identical to the `bl_idname` of the node class. This simplified a few things for development. This class name should start with a prefix `Sv` and contain only alphanumeric characters. Something like 'SvMyFirstNode' would be fine. If you want to automatically make the node available upon startup then this classname must be added to the `index.md` file in the correct category.
+A small (but significant) implementation detail of Sverchok is that name of the Node class should be identical to the `bl_idname` of the node class. This simplified a few things for development. This class name should start with a prefix `Sv` and contain only alphanumeric characters. Something like `SvMyFirstNode` would be fine. If you want to automatically make the node available upon startup then this classname must be added to the `index.md` file in the correct category.
 
 ##### docstring
 
@@ -121,5 +121,15 @@ This is where we add any custom UI (sliders/buttons/enumerators), this is like t
 This function is called whenever the node is told to update. It's where we get the content of the input sockets, and set the output of the output sockets. This function is sometimes big..and sometimes merely a few lines - you should look at existing nodes to get a feel for what to put in there.
 
 ### def register / def unregister
+
+```python
+def register():
+    bpy.utils.register_class(SvMyFirstNode)
+
+
+def unregister():
+    bpy.utils.unregister_class(SvMyFirstNode)
+```
+
 
 These function are called when you first `register` the node or `unregister` when you hit f8 or disable Sverchok.
