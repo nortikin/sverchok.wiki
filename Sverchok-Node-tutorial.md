@@ -19,7 +19,7 @@ from sverchok.node_tree import SverchCustomTreeNode
 from sverchok.data_structure import updateNode
 
 class option1(bpy.types.Node, SverchCustomTreeNode):
-    ''' short doc name '''
+    ''' docstring '''
     bl_idname = 'option1'
     bl_label = 'name shown in menu'
     bl_icon = 'GREASEPENCIL'
