@@ -162,7 +162,7 @@ You can reference a socket by index or name, you'll see we use either. Use whate
 
 #### data with layers / nested data
 
-We often pass around multiple lists inside a socket stream, like `[list1, list2, list3]`, each list can have a different length but should carry comparable data at the lowest level. For example: don't pass edges and polygons in a single socket stream. Pass either edges or polygons, but never both in one socket.
+We often pass around multiple lists inside a socket stream, like `[list1, list2, list3]`, each list can have a different length but should carry comparable data at the lowest level. For example: Never pass edges and polygons in a single socket stream. Pass either edges or polygons. There are several nodes with sockets labelled 'poly_edge', do not use those nodes as an example of good practice.
 
 The main confusion we've seen people face is the nestedness of the input socket data, you can narrow down the level of nestedness by indexing:
 
