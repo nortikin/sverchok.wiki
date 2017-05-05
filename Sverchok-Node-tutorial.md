@@ -96,7 +96,10 @@ This is a single or multi line string comment starting on the first line inside 
 ```python
 ''' mv show matrices /// this is ignored '''
 ```
-In the Node Search menu, anything trailing the `///` is ignored, but anything before it is included in the search results. So if I type `mv` into the search box then nodes that have those two letters in sequence in their docstring will be returned early. Most nodes do not yet implement this feature.
+In the Node Search menu, anything trailing the `///` is ignored, but anything before it is included in the search results. So if I type `mv` into the search box then nodes that have those two letters in sequence in their docstring will be returned early. Most nodes do not yet implement this feature. Matrix Viewer does, see:
+
+   ![image](https://cloud.githubusercontent.com/assets/619340/25749191/f52233ce-31ad-11e7-9471-8c60bc767861.png)
+
 
 ##### bl_idname
 
