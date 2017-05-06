@@ -1,4 +1,4 @@
-Macros as bits of code that you wish to execute often.
+Macros are bits of code that you wish to execute often.
 
 
 ![image](https://cloud.githubusercontent.com/assets/619340/25071250/9c8f10ba-22b2-11e7-9e95-87387a8693c0.png)
