@@ -10,12 +10,6 @@ Sverchok Site with Russian and English content.
 
 github page: [nortikin.github.io/sverchok/](http://nortikin.github.io/sverchok/) 
 
-### Learn Sverchok by recoding Dan Shiffman's 'Nature of Code'.
-
-I call this project 'Nature of Node' or 'Nature of recode'. A decentralized attempt at at implementing Dan Shiffman's "Nature of Code" using Sverchok Nodes / script-nodes / bpy.   
-
-[*Nature Of Node*](Nature-Of-Node)
-
 
 
 
