@@ -20,7 +20,7 @@ The proper procedure to editing code for the first time is:
    `git commit -am "commit message"`.  
    - keep the part between double quotes _descriptive and short_, use [this convention](https://github.com/joelparkerhenderson/git_commit_message) and you'll thank yourself later in life.
 
-6. To test the changes hit F8 if Blender is running. Sometimes a restart of Blender may be necessary, this is normal.
+7. To test the changes hit F8 if Blender is running. Sometimes a restart of Blender may be necessary, this is normal.
 
 #### returning to your branch at a later stage
 
