@@ -4,7 +4,7 @@
 
 Please follow our coding conventions. The simpler your contribution is, the easier it is to follow our conventions. If you are contributing something larger, look at the larger existing nodes for suggestions on formatting and naming conventions. 
 
-If you are relatively new to Python, check [this readability counts](https://www.youtube.com/watch?v=knMg6G9_XCg) video from pycon
+If you are relatively new to Python, check this [readability counts](https://www.youtube.com/watch?v=knMg6G9_XCg) video from pycon
 
 #### pep-8
 
