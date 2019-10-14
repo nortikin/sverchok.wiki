@@ -40,6 +40,6 @@ To configure Sverchok to publish gists by use of your GitHub account:
 2. Go to Preferences (Edit -> Preferences) dialog and find Sverchok preferences under "Add-ons" section.
 3. In Sverchok preferences, specify your GitHub access token:
 
-![](https://user-images.githubusercontent.com/284644/66766620-f2262700-eec7-11e9-9468-4f283d8aa89a.png)
+![](https://user-images.githubusercontent.com/284644/66767646-54802700-eeca-11e9-8998-33fac28e33a9.png)
 
 Now you should be able to export node tree setups to GitHub gist service by use of "Export to gist" button in the node editor's N panel.
