@@ -14,6 +14,20 @@ To create GitHub account, press "Sign up for GitHub" at the https://github.com/ 
 
 # Set up your GitHub Account
 
-To allow automated gists creation, you have to create a so-called "personal access token". For that, you have to navigate to your [GitHub settings page](https://github.com/settings/profile)
+To allow automated gists creation, you have to create a so-called "personal access token". For that, you have to navigate to your [Personal Access Tokens settings](https://github.com/settings/tokens). You may access the same page by going to [GitHub settings page](https://github.com/settings/profile)
 
-and then use the sidebar to go to [Personal Access Tokens settings](https://github.com/settings/tokens).
+![](https://user-images.githubusercontent.com/284644/66766618-f18d9080-eec7-11e9-99ea-455ba12fd2b7.png)
+
+then use the sidebar to go to "Developer Settings"
+
+![](https://user-images.githubusercontent.com/284644/66766834-83959900-eec8-11e9-9ad7-6c6f6fa30ca5.png)
+
+and then go to "Personal Access Tokens"
+
+![](https://user-images.githubusercontent.com/284644/66766836-83959900-eec8-11e9-8e57-683e574d3589.png)
+
+At that page, click "Generate new token" and allow the newly created token to create gists:
+
+![](https://user-images.githubusercontent.com/284644/66766619-f18d9080-eec7-11e9-8894-98280c1021e4.png)
+
+GitHub will provide you with a hexadecimal string (something like `0123ABCDE...`). Copy that string and store it safely.
