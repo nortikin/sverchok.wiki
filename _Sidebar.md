@@ -2,6 +2,7 @@
   - [Profile Node Examples](Profile-node-examples)
   - [Set up GitHub account for exporting node trees from Sverchok](Set-up-GitHub-account-for-exporting-node-trees-from-Sverchok)
   - [Custom Defaults](Custom-Defaults)
+  - [Non-standard Python modules installation](Non-standard-Python-modules-installation)
 - **For Developers**:
   - [Macros](Macros)
   - [Contributing](Contributing)
