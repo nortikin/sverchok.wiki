@@ -6,7 +6,7 @@ You may be interested in a discussion of different modules that may provide some
 
 # Install pip
 
-This I tested on latest Blender 2.81 builds. The similar instructions should work
+This I tested on latest Blender 2.81 builds. The similar instructions should work for other Blender 2.8x versions.
 
 ```
 $ /path/to/blender/2.xx/python/bin/python3 -m ensurepip
