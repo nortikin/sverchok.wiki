@@ -31,13 +31,14 @@ We do not have enough man-power to actively support more than one version of Sve
 
 # New nodes
 
-* "Sverchok" node, which generates a low-poly cricket mode — #2585
+* "Sverchok" node, which generates a low-poly cricket model — #2585
 * "List item insert" and "Mask to index" — #2512
 * "Circle Intersection" node — #2629
 * "Conic section" node — #2636
 * "Quadratic spline" node — #2642
 * "Dual Mesh" node — #2653
 * "Oscillator" node — #2652
+* "Triangle" node — #2647 
 
 # Updated nodes
 
