@@ -39,6 +39,7 @@ We do not have enough man-power to actively support more than one version of Sve
 * "Dual Mesh" node — #2653
 * "Oscillator" node — #2652
 * "Triangle" node — #2647 
+* "Number Range" node. Replaces "Range Float" and "Range Int" - #2682
 
 # Updated nodes
 
