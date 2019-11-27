@@ -40,6 +40,11 @@ We do not have enough man-power to actively support more than one version of Sve
 * "Oscillator" node — #2652
 * "Triangle" node — #2647 
 * "Number Range" node. Replaces "Range Float" and "Range Int" - #2682
+* "Make monotone polygon 2D" - #2623
+* "Edges to face 2D" - #2623
+* "Merge mesh 2D light" - #2623
+* "Crop mesh 2D" - #2623
+* "Dissolve faces 2D" - #2623
 
 # Updated nodes
 
@@ -55,6 +60,7 @@ The following nodes have received a massive functional update:
 * "Voronoi 2D" node has bugs fixed and new features added — see #2639.
 * "Adaptive Polygons" is now Mk2. It received bug fixes and a lot of new features — see #2647 and #2663.
 * "Extrude separate faces" node now has a possibility to provide face transformation by an arbitrary matrix — see #2659.
+* "Intersect edges" `sweeping line` algorithm of finding edges intersection in 2D mode was added - #2623
 
 
 # Missing nodes
