@@ -65,4 +65,15 @@ The following nodes have received a massive functional update:
 
 # Missing nodes
 
+The following nodes, which were present in 2.79, are missing for now (but will be ported some day):
+
+* "Empty Out"
+* "Viewer GP"
+* "Export GCode"
+* "Evaluate Image"
+* "Selection Grabber"
+
 # Known issues
+
+* [Viewer Draw priority issue](https://github.com/nortikin/sverchok/issues/2366)
+* [VD Experimental - current known issues](https://github.com/nortikin/sverchok/issues/2615)
