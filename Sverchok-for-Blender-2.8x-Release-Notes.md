@@ -45,6 +45,8 @@ We do not have enough man-power to actively support more than one version of Sve
 * "Merge mesh 2D light" - #2623
 * "Crop mesh 2D" - #2623
 * "Dissolve faces 2D" - #2623
+* "Random points on mesh" - #2716
+* "Chess selection" - #2729
 
 # Updated nodes
 
