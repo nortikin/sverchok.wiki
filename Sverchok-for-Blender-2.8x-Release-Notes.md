@@ -69,7 +69,6 @@ The following nodes have received a massive functional update:
 
 The following nodes, which were present in 2.79, are missing for now (but will be ported some day):
 
-* "Empty Out"
 * "Viewer GP"
 * "Export GCode"
 * "Evaluate Image"
