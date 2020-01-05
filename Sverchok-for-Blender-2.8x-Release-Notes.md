@@ -41,7 +41,6 @@ We do not have enough man-power to actively support more than one version of Sve
 * "Conic section" node — #2636
 * "Quadratic spline" node — #2642
 * "Dual Mesh" node — #2653
-* "Oscillator" node — #2652
 * "Triangle" node — #2647 
 * "Number Range" node. Replaces "Range Float" and "Range Int" - #2682
 * "Make monotone polygon 2D" - #2623
@@ -59,7 +58,6 @@ We do not have enough man-power to actively support more than one version of Sve
 * "Split Faces" and "Make faces planar" nodes — see #2754
 * "Symmetrize" node — see #2741
 * "Delaunay 2D CDT" node (available since Blender 2.81 only) — similar to "Delaunay 2D", but faster and has some additional options — see #2740
-* "Random points on mesh" — see #2716
 * "Waveform Output" node — see #2703
 * "Oscillator" node — see #2652
 * "Framework" node for carcass / frame / ferme constructions — see #2706
