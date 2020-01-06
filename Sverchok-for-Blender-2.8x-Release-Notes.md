@@ -80,6 +80,7 @@ The following nodes have received a massive functional update:
 * "Intersect edges" `sweeping line` algorithm of finding edges intersection in 2D mode was added - #2623
 * "Mesh Expression" node now can generate arbitrary per-face and per-vertex data (for example, vertex colors and face materials information).
 * "Extrude edges" node is now Mk2 and allows you to extrude selected edges only.
+* "Extrude Separate Faces" and "Extrude Region" nodes now have Mask output and FaceData sockets support — see #2794.
 * "Mirror" node is now Mk2 and has some new options — see #2741.
 * New options were added to the "Bevel" node, which appeared in the recent Blender versions.
 
