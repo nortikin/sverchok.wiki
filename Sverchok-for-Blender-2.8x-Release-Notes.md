@@ -45,7 +45,6 @@ We do not have enough man-power to actively support more than one version of Sve
 * "Quadratic spline" node — #2642
 * "Dual Mesh" node — #2653
 * "Triangle" node — #2647 
-* "Number Range" node. Replaces "Range Float" and "Range Int" - #2682
 * "Make monotone polygon 2D" - #2623
 * "Edges to face 2D" - #2623
 * "Merge mesh 2D light" - #2623
