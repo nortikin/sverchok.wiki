@@ -9,6 +9,7 @@
   - [Macros](Macros)
   - [Contributing](Contributing)
     - [Git practices](Git-Practices)
+  - [Building documentation tarball](How-to-build-Sverchok-documentation-with-images-included)
   - [Sverchok Node Tutorial](Sverchok-Node-Tutorial)
     - [High-level node howto](HighLevelNode)
     - [Details](LowLevelNodeDetails)
