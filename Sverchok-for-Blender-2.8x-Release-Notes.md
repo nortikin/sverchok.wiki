@@ -118,3 +118,5 @@ You can always check [our issue tracker](https://github.com/nortikin/sverchok/is
 The nodes that output Blender objects, were creating groups in 2.79. There are no groups in 2.8x, so they are not doing it now. There is [an issue](https://github.com/nortikin/sverchok/issues/2812) in the nearest plans to make such nodes make collections instead.
 
 There are [known problems with Monad nodes](https://github.com/nortikin/sverchok/issues?q=is%3Aissue+is%3Aopen+label%3AMonad), but they are not related to 2.8x porting, they existed before. There are plans to fix them in the near future.
+
+See also [the list of currently open pull requests](https://github.com/nortikin/sverchok/pulls) to know what development is currently going on.
