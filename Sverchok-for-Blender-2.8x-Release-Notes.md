@@ -93,6 +93,8 @@ The following nodes have received a massive functional update:
 
 # Miscellaneous
 
+* Viewer Nodes that generate/update Objects in the Blender scene now use more shared code, making it easier to maintain.
+* Screen DPI now automatically used for nodes that draw with bgl to the NodeView
 * A new "Turtle API" module (`sverchok.utils.turtle`) was added, for script nodes to describe complex face selection patterns — see #2760.
 
 # Missing nodes
