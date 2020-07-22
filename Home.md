@@ -5,7 +5,7 @@ Sverchok Site with Russian and English content.
 
 [Offline documentation](http://nikitron.cc.ua/sverch/docs.tar) is available in its entirety as a downloadable _tar_ file.
 
-[vk page](http://vk.com/public35076122)
+[vk page](https://vk.com/sverchok_b3d)
 
 github page: [nortikin.github.io/sverchok/](http://nortikin.github.io/sverchok/) 
 
