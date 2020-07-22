@@ -129,7 +129,7 @@ Maybe you will need to do next:
 
 Add sverchok freecad-python3-lib path:  
 
-[/usr/lib/freecad-python3/lib/]  
+    /usr/lib/freecad-python3/lib/   
 
 
 [1]: http://blender.org
