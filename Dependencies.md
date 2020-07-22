@@ -131,6 +131,13 @@ Add sverchok freecad-python3-lib path:
 
     /usr/lib/freecad-python3/lib/   
 
+### Windovs:  
+
+Download and install [PY3.7-win][17]
+
+Add sverchok freecad-python3-lib path:  
+
+    ...\conda-0.18.3\bin  
 
 [1]: http://blender.org
 [2]: https://github.com/nortikin/sverchok
@@ -148,4 +155,4 @@ Add sverchok freecad-python3-lib path:
 [14]: https://pip.pypa.io/en/stable/installing/
 [15]: https://github.com/elmotec/circlify
 [16]: https://en.wikipedia.org/wiki/Differentiable_curve#Frenet_frame
-
+[17]: https://github.com/sgrogan/FreeCAD/releases/tag/PY3.7-win
