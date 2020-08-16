@@ -165,7 +165,6 @@ as it is described in [Geomdl instruction][9]:
 The following nodes become available only when you install Geomdl:
 
 * Approximate NURBS Curve
-* Interpolate NURBS Curve
 * Approximate NURBS Surface
 * Interpolate NURBS Surface
 * Quads to NURBS
@@ -177,6 +176,7 @@ The following nodes can optionally use Geomdl:
 * Build NURBS Curve
 * Build NURBS Surface
 * Interpolating Surface
+* Interpolate NURBS Curve
 * NURBS In
 
 ## Install FreeCAD py3lib 
