@@ -12,7 +12,7 @@ we can configure two things:
 
 We can now configure node defaults from a _.json_ file located in `..datafiles/sverchok/node_defaults/`.  We can tell sverchok where to find this file by just passing the location of datafiles/sverchok in the user preferences of sverchok. It will look something like this:
 
-https://user-images.githubusercontent.com/619340/91434592-54301680-e865-11ea-83d0-dece782d4f78.png
+![image](https://user-images.githubusercontent.com/619340/91434592-54301680-e865-11ea-83d0-dece782d4f78.png)
 
 ##### datafiles/sverchok/node_defaults/node_defaults.json
 ```json
