@@ -8,7 +8,7 @@ One thing you will have to install anyway if you want to use these external libr
 Some of dependencies can be installed easily, by just running `pip`. For such
 dependencies, Sverchok supports easy-to-use installation user interface.
 To use it, navigate to Edit => Preferences, then locate Sverchok
-preferences under Addons section:
+preferences under Addons section; then navigate to the "Extra Nodes" tab:
 
 ![Settings](https://user-images.githubusercontent.com/284644/92996779-93c65600-f527-11ea-8b88-1ea3b2bc4559.png)
 
