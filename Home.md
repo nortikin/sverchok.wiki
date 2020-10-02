@@ -1,13 +1,18 @@
-[home Russian](http://nikitron.cc.ua/sverchok_ru.html) / [home English](http://nikitron.cc.ua/sverchok_en.html)  
+![ICON](https://raw.githubusercontent.com/nortikin/sverchok/master/ui/logo/png/sverchock_icon_t.png)
+[home Russian](http://nikitron.cc.ua/sverchok_ru.html) | [home English](http://nikitron.cc.ua/sverchok_en.html)  
 Sverchok Site with Russian and English content.
 
-[Online documentation](http://nikitron.cc.ua/sverch/html/main.html) contains comprehensive (mostly) up-to-date documentation for the majority of nodes. This is a perpetual work in progress. If you find mistakes or think any of the reference is incomplete then feel free to make a new issue on the issue tracker and one of us will review and update the doc at our earliest convenience.
+[Readme Russian](https://github.com/nortikin/sverchok/blob/master/README_RU.md) | [Readme English](https://github.com/nortikin/sverchok/blob/master/README.md)
 
-[Offline documentation](http://nikitron.cc.ua/sverch/docs.tar) is available in its entirety as a downloadable _tar_ file.
+Documentation is ~~WIP~~. Feel free to make an issue and fix mistales by yourself. 
 
-[vk page](https://vk.com/sverchok_b3d)
+[Online documentation](http://nikitron.cc.ua/sverch/html/main.html) | [Offline documentation](http://nikitron.cc.ua/sverch/docs.tar) 
 
-github page: [nortikin.github.io/sverchok/](http://nortikin.github.io/sverchok/) 
+[VK](https://vk.com/sverchok_b3d) 
+
+[sverchok.github.io](http://nortikin.github.io/sverchok/) 
+
+[Telegram](https://t.me/sverchok3d) 
 
 
 
