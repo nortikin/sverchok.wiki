@@ -238,18 +238,18 @@ While it is ```activated``` type ```which freecad``` and use this path for the s
 
 ## Side extending packages
 
-### Install Ladybug 
+### Ladybug 
 [Repository is here][21], but [install addon from here][22]. Ladybug is a Python library to load, analyze and modify EnergyPlus Weather files (epw).
 
-### IFC
+### IFC 
 Coming soon and [installation will be here][22]. IFC is schema for architects BIM model to be shared. All significant BIM software supports IFC import/export.
 
-### Sverchok-extra
+### Sverchok-extra 
 You can install [additional extra nodes here][23] with some additional curve/surface/solids/fields nodes.
 
 ## Troubles with pip
-If you admit some kind of errors with pip, you can try:
-Wipe all versions of pip from `2.90\python\lib\site-packages` and then run `2.90\python\bin> ./python.exe -m ensurepip -U`
+If you admit some kind of errors with pip, you can try:      
+Wipe all versions of pip from `2.90\python\lib\site-packages` and then run `2.90\python\bin> ./python.exe -m ensurepip -U`    
 
 
 
