@@ -7,15 +7,11 @@
 
 [Readme Russian](https://github.com/nortikin/sverchok/blob/master/README_RU.md) | [Readme English](https://github.com/nortikin/sverchok/blob/master/README.md)
 
-Documentation is ==WIP==. Feel free to make an issue and fix mistales by yourself. 
+Documentation is WIP:
 
 [Online documentation](http://nikitron.cc.ua/sverch/html/main.html) | [Offline documentation](http://nikitron.cc.ua/sverch/docs.tar) 
 
-[VK](https://vk.com/sverchok_b3d) 
-
-[sverchok.github.io](http://nortikin.github.io/sverchok/) 
-
-[Telegram](https://t.me/sverchok3d) 
+[VK](https://vk.com/sverchok_b3d) | [sverchok.github.io](http://nortikin.github.io/sverchok/) | [Telegram](https://t.me/sverchok3d) 
 
 
 
