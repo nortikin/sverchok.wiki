@@ -1,5 +1,5 @@
 <p align="center">
-<img src="ui/logo/png/sverchock_icon_t.png" width="100" title="hover text">
+<img src="https://raw.githubusercontent.com/nortikin/sverchok/master/ui/logo/png/sverchock_icon_t.png" width="100" title="hover text">
 </p>
 <h1 align="center">Sverchok</h1> 
 
