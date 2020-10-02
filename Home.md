@@ -1,4 +1,7 @@
-<p align="center">![ICON](https://raw.githubusercontent.com/nortikin/sverchok/master/ui/logo/png/sverchock_icon_t.png)</p>    
+<p align="center">
+<img src="ui/logo/png/sverchock_icon_t.png" width="100" title="hover text">
+</p>
+<h1 align="center">Sverchok</h1> 
 
 [home Russian](http://nikitron.cc.ua/sverchok_ru.html) | [home English](http://nikitron.cc.ua/sverchok_en.html)   
 
