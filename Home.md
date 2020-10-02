@@ -1,10 +1,10 @@
-![ICON](https://raw.githubusercontent.com/nortikin/sverchok/master/ui/logo/png/sverchock_icon_t.png)
-[home Russian](http://nikitron.cc.ua/sverchok_ru.html) | [home English](http://nikitron.cc.ua/sverchok_en.html)  
-Sverchok Site with Russian and English content.
+![ICON](https://raw.githubusercontent.com/nortikin/sverchok/master/ui/logo/png/sverchock_icon_t.png)    
+
+[home Russian](http://nikitron.cc.ua/sverchok_ru.html) | [home English](http://nikitron.cc.ua/sverchok_en.html)   
 
 [Readme Russian](https://github.com/nortikin/sverchok/blob/master/README_RU.md) | [Readme English](https://github.com/nortikin/sverchok/blob/master/README.md)
 
-Documentation is ~~WIP~~. Feel free to make an issue and fix mistales by yourself. 
+Documentation is ==WIP==. Feel free to make an issue and fix mistales by yourself. 
 
 [Online documentation](http://nikitron.cc.ua/sverch/html/main.html) | [Offline documentation](http://nikitron.cc.ua/sverch/docs.tar) 
 
