@@ -1,4 +1,5 @@
 - **For Users**:
+  - [Web resources about Sverchok](Resources)
   - [Dependencies and their installation](Dependencies)
   - [Sverchok for Blender 2.8x Release Notes](Sverchok-for-Blender-2.8x-Release-Notes)
   - [Profile Node Examples](Profile-node-examples)
