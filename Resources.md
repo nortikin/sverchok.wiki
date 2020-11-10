@@ -25,13 +25,19 @@ we also curated a few galleries with screenshots + zips, because being able to l
 
 YouTube channels:
 
-- [Official channel](https://www.youtube.com/channel/UCNcvu4xtUVecKZ5si0YOgOg)
+- [Official channel](https://www.youtube.com/channel/UCNcvu4xtUVecKZ5si0YOgOg) (currently in Russian only)
 - We have to mention [Jimmy Gunawan's channel](https://www.youtube.com/channel/UC7ED1eB6DET3fPOWxcDJ1lw). It contains a lot of materials, although most of them are more like showcases, than tutorials.
 - [3drwny channel](https://www.youtube.com/channel/UCiVN2THC2OUZwMlMgLCf1wQ)
 - [Durman's channel](https://www.youtube.com/channel/UCG0X2w4SETBI745pGK_Zccg)
 - [CodePlastic channel](https://www.youtube.com/channel/UCDLYqkCYi_l3cNWnYMkBLxA)
+- [Portnov's channel](https://www.youtube.com/channel/UCYtA-8z7HzZsIFyZ6dA3R0g)
 
 Random YouTube videos:
 - https://www.youtube.com/watch?v=46AhG7WtS9I
 - https://www.youtube.com/watch?v=0BJQEUUcdLQ
 - https://www.youtube.com/watch?v=1UA_A-LLolw
+- https://www.youtube.com/watch?v=mHNeH8H2wZI
+- https://www.youtube.com/watch?v=BeC10tyfoA8
+- https://www.youtube.com/watch?v=wQZR1azJegQ
+- https://www.youtube.com/watch?v=_o4NuWVPEKI (in Russian)
+- https://www.youtube.com/watch?v=t56vQIaH7DI
