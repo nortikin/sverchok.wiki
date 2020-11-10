@@ -16,6 +16,7 @@ The twittersphere ([#sverchok #b3d](https://twitter.com/hashtag/sverchok)) has s
 - https://twitter.com/asahidari
 - https://twitter.com/BennyGovaerts
 - https://twitter.com/ChamerlatL
+- https://twitter.com/one_raw_artist
 
 we also curated a few galleries with screenshots + zips, because being able to load a node tree on your own machine and adjust variables will provide more insight in a shorter space of time, than a full tutorial about that node tree. People are generally well able to detect patterns in information, this includes abstract complicated stuff like nodetrees/sverchok.
 
