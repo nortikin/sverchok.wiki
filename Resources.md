@@ -22,3 +22,13 @@ we also curated a few galleries with screenshots + zips, because being able to l
 - [Gallery tickets](https://github.com/nortikin/sverchok/issues?q=label%3AGallery)
 
 (well the original intention was to provide a screenshot and a nodetree download... but not everyone does that)
+
+YouTube channels:
+
+- [Official channel](https://www.youtube.com/channel/UCNcvu4xtUVecKZ5si0YOgOg)
+- We have to mention [Jimmy Gunawan's channel](https://www.youtube.com/channel/UC7ED1eB6DET3fPOWxcDJ1lw). It contains a lot of materials, although most of them are more like showcases, than tutorials.
+- [3drwny channel](https://www.youtube.com/channel/UCiVN2THC2OUZwMlMgLCf1wQ)
+- [Durman's channel](https://www.youtube.com/channel/UCG0X2w4SETBI745pGK_Zccg)
+
+Random YouTube videos:
+- https://www.youtube.com/watch?v=1UA_A-LLolw
