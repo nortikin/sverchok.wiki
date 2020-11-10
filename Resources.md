@@ -29,6 +29,9 @@ YouTube channels:
 - We have to mention [Jimmy Gunawan's channel](https://www.youtube.com/channel/UC7ED1eB6DET3fPOWxcDJ1lw). It contains a lot of materials, although most of them are more like showcases, than tutorials.
 - [3drwny channel](https://www.youtube.com/channel/UCiVN2THC2OUZwMlMgLCf1wQ)
 - [Durman's channel](https://www.youtube.com/channel/UCG0X2w4SETBI745pGK_Zccg)
+- [CodePlastic channel](https://www.youtube.com/channel/UCDLYqkCYi_l3cNWnYMkBLxA)
 
 Random YouTube videos:
+- https://www.youtube.com/watch?v=46AhG7WtS9I
+- https://www.youtube.com/watch?v=0BJQEUUcdLQ
 - https://www.youtube.com/watch?v=1UA_A-LLolw
