@@ -1,5 +1,7 @@
 This page contains links to web resources about Sverchok, including examples, tutorials and so on.
 
+- [Blenderartists topic about Sverchok](https://blenderartists.org/t/wip-sverchok-parametric-nodes-for-architects/557250)
+
 The twittersphere ([#sverchok #b3d](https://twitter.com/hashtag/sverchok)) has some excellent examples of what users/contributors are achieving, despite the not-super-comprehensive documentation. Especially (in no particular order, and this is not an exhaustive list)
 
 - https://twitter.com/erindale_xyz
