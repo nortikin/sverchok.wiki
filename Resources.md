@@ -1,0 +1,21 @@
+This page contains links to web resources about Sverchok, including examples, tutorials and so on.
+
+The twittersphere ([#sverchok #b3d](https://twitter.com/hashtag/sverchok)) has some excellent examples of what users/contributors are achieving, despite the not-super-comprehensive documentation. Especially (in no particular order, and this is not an exhaustive list)
+
+- https://twitter.com/erindale_xyz
+- https://twitter.com/portnov9
+- https://twitter.com/bluefox_3d
+- https://twitter.com/VicDoval
+- https://twitter.com/msurguy
+- https://twitter.com/3drwny
+- https://twitter.com/SoluSerg
+- https://twitter.com/ricardomatiaspt
+- https://twitter.com/asahidari
+- https://twitter.com/BennyGovaerts
+- https://twitter.com/ChamerlatL
+
+we also curated a few galleries with screenshots + zips, because being able to load a node tree on your own machine and adjust variables will provide more insight in a shorter space of time, than a full tutorial about that node tree. People are generally well able to detect patterns in information, this includes abstract complicated stuff like nodetrees/sverchok.
+
+- [Gallery tickets](https://github.com/nortikin/sverchok/labels/Gallery)
+
+(well the original intention was to provide a screenshot and a nodetree download... but not everyone does that)
