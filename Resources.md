@@ -20,7 +20,7 @@ The twittersphere ([#sverchok #b3d](https://twitter.com/hashtag/sverchok)) has s
 
 we also curated a few galleries with screenshots + zips, because being able to load a node tree on your own machine and adjust variables will provide more insight in a shorter space of time, than a full tutorial about that node tree. People are generally well able to detect patterns in information, this includes abstract complicated stuff like nodetrees/sverchok.
 
-- [Gallery tickets](https://github.com/nortikin/sverchok/issues?q=label%3AGallery)
+- [Gallery tickets](https://github.com/nortikin/sverchok/issues?q=label%3AGallery+sort%3Acreated-asc)
 
 (well the original intention was to provide a screenshot and a nodetree download... but not everyone does that)
 
