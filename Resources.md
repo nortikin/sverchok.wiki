@@ -32,6 +32,7 @@ YouTube channels:
 - [Durman's channel](https://www.youtube.com/channel/UCG0X2w4SETBI745pGK_Zccg)
 - [CodePlastic channel](https://www.youtube.com/channel/UCDLYqkCYi_l3cNWnYMkBLxA)
 - [Portnov's channel](https://www.youtube.com/channel/UCYtA-8z7HzZsIFyZ6dA3R0g)
+- [Maksim Romanko's channel](https://www.youtube.com/channel/UCuxdcJziJbeMVCw4hkdKEVg) (currently in Russian only)
 
 Random YouTube videos:
 - https://www.youtube.com/watch?v=46AhG7WtS9I
