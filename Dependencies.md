@@ -253,7 +253,7 @@ You can install [additional extra nodes here][23] with some additional curve/sur
 
 It can appear that the problem is in filesystem permissions. Try running Blender from an administrator account and install dependencies in this mode.
 
-Another possibility is to use a prepared [archive with Python libraries][24]. Zip archive is to be unpacked into `..\Blender 2.--\2.--\python`. For FreeCAD libraries installation, specify `\Blender 2.--\2.--\python\lib\site-packages\conda-0.18.3\bin`.
+Another possibility is to use a prepared [archive with Python libraries][24]. Zip archive is to be unpacked into `..\Blender 2.**\2.**\python`. For FreeCAD libraries installation, specify `\Blender 2.**\2.**\python\lib\site-packages\conda-0.18.3\bin`.
 
 This archive was tested to be working with Blender versions since 2.83 to 2.92.
 
