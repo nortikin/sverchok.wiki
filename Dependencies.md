@@ -253,6 +253,8 @@ You can install [additional extra nodes here][23] with some additional curve/sur
 
 It can appear that the problem is in filesystem permissions. Try running Blender from an administrator account and install dependencies in this mode.
 
+Another possibility is to use a prepared [archive with Python libraries][24]. Zip archive is to be unpacked into `..\Blender 2.--\2.--\python`. For FreeCAD libraries installation, specify `\Blender 2.--\2.--\python\lib\site-packages\conda-0.18.3\bin`.
+
 ## I can't install dependencies on Linux, while using Blender installed from Snap
 
 Snap creates readonly file system, so you can't put depencencies into it. The only way known to work reliably is to not use Blender from Snap for Sverchok, if you want to use depencencies. The recommended way is to just download Blender's `tar.xz` from blender.org and unpack it.
@@ -301,3 +303,4 @@ Wipe all versions of pip from `2.90\python\lib\site-packages` and then run `2.90
 [21]: https://github.com/ladybug-tools/ladybug-blender
 [22]: https://blenderbim.org/download.html
 [23]: https://github.com/portnov/sverchok-extra
+[24]: https://yadi.sk/d/GkxlG9udNfWdfw
