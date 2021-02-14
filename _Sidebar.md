@@ -8,6 +8,7 @@
   - [Installation on Gentoo-based systems](https://github.com/nortikin/sverchok/issues/3512)
   - [Non-standard Python modules installation](Non-standard-Python-modules-installation)
   - [Sverchok for Blender 2.79 Installation](Sverchok-for-Blender-2.79-installation)
+  - [Sverchok Extensions](Sverchok-Extensions)
 - **For Developers**:
   - [Install Development version](Install-Development-version)
   - [Contributing](Contributing)
