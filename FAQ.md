@@ -24,6 +24,8 @@ Specific transform and spatial tools.
 ***
 
 Geometry nodes is modifier ATM. Node-based modifier. 
+
 It can be extended to Everything nodes if only blender core be refactored. 
+
 Aim of GN EN is modelling/animation/artistic stuff.
 
