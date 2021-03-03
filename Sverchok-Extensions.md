@@ -6,4 +6,4 @@ External Blender Add-ons that expand Sverchok Capabilities:
 
 - [IFC Nodes](https://blenderbim.org/download.html): manipulate and analyse IFC BIM data. (Alpha State)
 
-- [Topology nodes](https://github.com/wassimj/topologicsverchok): topology graphs with microsoft library used. (Alpha State)
+- [Topology nodes](https://github.com/wassimj/topologicsverchok): geometry topology generating and analyzing with microsoft library used. (Alpha State)
