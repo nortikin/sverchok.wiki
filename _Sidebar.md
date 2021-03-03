@@ -9,6 +9,7 @@
   - [Non-standard Python modules installation](Non-standard-Python-modules-installation)
   - [Sverchok for Blender 2.79 Installation](Sverchok-for-Blender-2.79-installation)
   - [Sverchok Extensions](Sverchok-Extensions)
+  - [FAQ](FAQ)
 - **For Developers**:
   - [Install Development version](Install-Development-version)
   - [Contributing](Contributing)
