@@ -1,7 +1,16 @@
-This page contains links to web resources about Sverchok, including examples, tutorials and so on.
+### Links to web resources about Sverchok, including examples, tutorials and so on.
 
 - [Blenderartists topic about Sverchok](https://blenderartists.org/t/wip-sverchok-parametric-nodes-for-architects/557250)
 - [Sverchok tag on Blender.stackexchange.com](https://blender.stackexchange.com/questions/tagged/sverchok)
+- [VK (RU)](https://vk.com/sverchok_b3d)
+- [Gists (search)](https://vk.cc/bVYEvX)
+- [Discord (EN/RU)](https://discord.gg/pjHHhjJz8Z)
+- [Reddit (search)](https://vk.cc/bVYEwd)
+- [Telegram (EN/RU)](https://t.me/sverchok3d)
+- [Twitters (search)](https://twitter.com/hashtag/sverchok?f=live)
+- [Instagram (poor)](https://www.instagram.com/explore/tags/sverchok/)
+- [Facebook (RU)](https://vk.cc/bWIyg9)
+- [Rocketchat (poor)](https://open.rocket.chat/channel/sverchok)
 
 The twittersphere ([#sverchok #b3d](https://twitter.com/hashtag/sverchok)) has some excellent examples of what users/contributors are achieving, despite the not-super-comprehensive documentation. Especially (in no particular order, and this is not an exhaustive list)
 
@@ -18,11 +27,9 @@ The twittersphere ([#sverchok #b3d](https://twitter.com/hashtag/sverchok)) has s
 - https://twitter.com/ChamerlatL
 - https://twitter.com/one_raw_artist
 
-we also curated a few galleries with screenshots + zips, because being able to load a node tree on your own machine and adjust variables will provide more insight in a shorter space of time, than a full tutorial about that node tree. People are generally well able to detect patterns in information, this includes abstract complicated stuff like nodetrees/sverchok.
+Galleries with screenshots + zips. Approach to learn on examples is the best:
 
-- [Gallery tickets](https://github.com/nortikin/sverchok/issues?q=label%3AGallery+sort%3Acreated-asc)
-
-(well the original intention was to provide a screenshot and a nodetree download... but not everyone does that)
+- [Gallery tickets (please, provide a screenshot and a nodetree to download/import)](https://github.com/nortikin/sverchok/issues?q=label%3AGallery+sort%3Acreated-asc)
 
 YouTube channels:
 
