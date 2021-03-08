@@ -204,7 +204,7 @@ The following nodes can optionally use Geomdl:
 
 ## Install FreeCAD py3lib 
 
-You have to use FreeCAD of version 0.18 or newer (nightly builds of 0.19 work fine).
+You have to use FreeCAD of version 0.18 (0.19 could not work).
 
 ### Linux:  
 
