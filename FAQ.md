@@ -48,5 +48,8 @@ This time you should see that pip is actually installing package.
 If you admit some kind of errors with pip, you can try:      
 Wipe all versions of pip from `2.90\python\lib\site-packages` and then run `2.90\python\bin> ./python.exe -m ensurepip -U`    
 
+# Gentoo installation
+
+  - [Installation on Gentoo-based systems](https://github.com/nortikin/sverchok/issues/3512)
 
 [1]: https://yadi.sk/d/GkxlG9udNfWdfw
