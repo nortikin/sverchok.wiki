@@ -267,8 +267,5 @@ Full list placed [here][25]
 [18]: https://www.python.org
 [19]: https://www.python.org/downloads/release/python-377/
 [20]: https://forum.freecadweb.org/viewtopic.php?f=42&t=46144&start=10#p397181
-[21]: https://github.com/ladybug-tools/ladybug-blender
-[22]: https://blenderbim.org/download.html
-[23]: https://github.com/portnov/sverchok-extra
 [24]: https://github.com/nortikin/sverchok/wiki/FAQ
 [25]: https://github.com/nortikin/sverchok/wiki/Sverchok-Extensions
