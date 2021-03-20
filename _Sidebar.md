@@ -3,6 +3,7 @@
   - [Dependencies and their installation](Dependencies)
      * [Simple dependencies](Simple-dependencies)
      * [PIP](PIP)
+       - [Non-standard Python modules installation](Non-standard-Python-modules-installation)
      * [SciPy](SciPy)
      * [SciKit image](SciKit)
      * [Circlify](Circlify)
@@ -14,7 +15,7 @@
   - [Set up GitHub account for exporting node trees from Sverchok](Set-up-GitHub-account-for-exporting-node-trees-from-Sverchok)
   - [Custom Defaults](Custom-Defaults)
   - [Installation on Gentoo-based systems](https://github.com/nortikin/sverchok/issues/3512)
-  - [Non-standard Python modules installation](Non-standard-Python-modules-installation)
+
   - [Sverchok for Blender 2.79 Installation](Sverchok-for-Blender-2.79-installation)
   - [Sverchok Extensions](Sverchok-Extensions)
   - [FAQ](FAQ)
