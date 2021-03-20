@@ -3,7 +3,7 @@
   - [Dependencies and their installation](Dependencies)
      * [Simple dependencies](Simple-dependencies)
      * [PIP](PIP)
-       - [Side modules](Non-standard-Python-modules-installation)
+     - [Side modules](Non-standard-Python-modules-installation)
      * [SciPy](SciPy)
      * [SciKit image](SciKit)
      * [Circlify](Circlify)
