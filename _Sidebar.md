@@ -2,6 +2,7 @@
   - [Web resources about Sverchok](Resources)
   - [Dependencies and their installation](Dependencies)
     - [Simple dependencies](Simple-dependencies)
+    - [PIP](PIP)
   - [Sverchok for Blender 2.8x Release Notes](Sverchok-for-Blender-2.8x-Release-Notes)
   - [Profile Node Examples](Profile-node-examples)
   - [Set up GitHub account for exporting node trees from Sverchok](Set-up-GitHub-account-for-exporting-node-trees-from-Sverchok)
