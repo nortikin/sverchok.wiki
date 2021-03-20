@@ -2,7 +2,7 @@
 
     $ /path/to/blender/2.xx/python/bin/python3.7m -m pip install -U scipy
 
-The following nodes become available only when you install SciPy:
+The following nodes become available only when you install [SciPy][4]:
 
 * Intersect Curve with Plane
 * RBF Curve
@@ -30,3 +30,5 @@ The following nodes can optionally use SciPy:
 
 * Mesh Normal Field
 * Interpolating Surface
+
+[4]: https://scipy.org/
