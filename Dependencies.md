@@ -238,7 +238,7 @@ While it is ```activated``` type ```which freecad``` and use this path for the s
 
 # Side extending packages
 
-Full list placed [here][25]
+[Here][25]
 
 
 # Troubleshooting
