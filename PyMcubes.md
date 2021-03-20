@@ -21,7 +21,7 @@ I've found the simplest way is to do
 
 There may be more correct way, but I do not know it.
 
-After that, you can install PyMCubes by
+After that, you can install [PyMCubes][8] by
 
     $ /path/to/blender/2.xx/python/bin/python3.7m -m pip install -U PyMCubes
 
@@ -32,3 +32,4 @@ The following node can optionally use PyMCubes:
 
 
 [7]: https://cython.org/
+[8]: https://github.com/pmneila/PyMCubes
