@@ -28,3 +28,7 @@ If, for some reason, Option 1 does not work for you (on some system Python says
     $ /path/to/blender/2.xx/python/bin/python3.7m /path/to/get-pip.py
 
 Please refer to [official pip site][14] for official installation instructions.
+
+
+[13]: https://bootstrap.pypa.io/get-pip.py
+[14]: https://pip.pypa.io/en/stable/installing/
