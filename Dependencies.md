@@ -240,11 +240,6 @@ While it is ```activated``` type ```which freecad``` and use this path for the s
 
 Full list placed [here][25]
 
-Ladybug. [Repository is here][21], but [install addon from here][22]. Ladybug is a Python library to load, analyze and modify EnergyPlus Weather files (epw).
-
-IFC. [IFC nodes here][22]. IFC is schema for architects BIM model to be shared. All significant BIM software supports IFC import/export.
-
-Sverchok-extra. [Additional extra nodes here][23] with own curve/surface/solids/fields/list nodes.
 
 ## Troubleshooting
 
