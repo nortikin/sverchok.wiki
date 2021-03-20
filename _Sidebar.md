@@ -11,13 +11,13 @@
      * [GeomDL](GeomDL)
      * [FreeCAD](FreeCAD)
   - [Sverchok for Blender 2.8x Release Notes](Sverchok-for-Blender-2.8x-Release-Notes)
-  - [Profile Node Examples](Profile-node-examples)
+  - [Sverchok for Blender 2.79 Installation](Sverchok-for-Blender-2.79-installation)
   - [Set up GitHub account for exporting node trees from Sverchok](Set-up-GitHub-account-for-exporting-node-trees-from-Sverchok)
   - [Custom Defaults](Custom-Defaults)
-  - [Installation on Gentoo-based systems](https://github.com/nortikin/sverchok/issues/3512)
-  - [Sverchok for Blender 2.79 Installation](Sverchok-for-Blender-2.79-installation)
   - [Sverchok Extensions](Sverchok-Extensions)
   - [FAQ](FAQ)
+- **Examples**:
+  - [Profile Node Examples](Profile-node-examples)
 - **For Developers**:
   - [Install Development version](Install-Development-version)
   - [Contributing](Contributing)
