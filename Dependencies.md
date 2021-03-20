@@ -3,7 +3,7 @@ Sverchok can use several external libraries, that provide some mathematical or o
 One thing you will have to install anyway if you want to use these external libraries is
 [pip][6]. All libraries are installed with it.
 
-## Simple dependencies installation UI
+# Simple dependencies installation UI
 
 Some of dependencies can be installed easily, by just running `pip`. For such
 dependencies, Sverchok supports easy-to-use installation user interface.
