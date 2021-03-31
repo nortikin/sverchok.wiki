@@ -12,7 +12,7 @@
      * [FreeCAD](FreeCAD)
   - [Sverchok for Blender 2.8x Release Notes](Sverchok-for-Blender-2.8x-Release-Notes)
   - [Sverchok for Blender 2.79 Installation](Sverchok-for-Blender-2.79-installation)
-  - [Interface overview](interface_overview)
+  - [Interface overview](interface-overview)
   - [Set up GitHub account for exporting node trees from Sverchok](Set-up-GitHub-account-for-exporting-node-trees-from-Sverchok)
   - [Custom Defaults](Custom-Defaults)
   - [Sverchok Extensions](Sverchok-Extensions)
