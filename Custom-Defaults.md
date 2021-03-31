@@ -2,7 +2,7 @@
 
 When we (as coders) submit a node, we decide on sane defaults. Sometimes those defaults are not optimal for you (the user). If you find yourself always tweaking the parameters of a node before using it, then you might want to define custom node defaults. This is done by using Presets mechanism.
 
-![presets](https://pasteall.org/media/1/8/18ee81e45ba5b5e17f0bef1899c69bd0.png)
+![presets](https://user-images.githubusercontent.com/5783432/113170884-a435e800-924f-11eb-973e-1e0f84cb3be0.png)
 1. In Presets panel choose your node
 2. Choose preset
 
