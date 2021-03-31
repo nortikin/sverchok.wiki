@@ -2,6 +2,13 @@
 
 When we (as coders) submit a node, we decide on sane defaults. Sometimes those defaults are not optimal for you (the user). If you find yourself always tweaking the parameters of a node before using it, then you might want to define custom node defaults. This is done by using Presets mechanism.
 
+![presets](https://pasteall.org/media/1/8/18ee81e45ba5b5e17f0bef1899c69bd0.png)
+1. In Presets panel choose your node
+2. Choose preset
+or
+3. RMB on node and choose Node Presets
+4. Choose preset (or set new from current parameters)
+
 How it works:
 
 * You configure the node as you wish
