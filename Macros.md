@@ -1,6 +1,6 @@
 Macros are bits of code that you wish to execute often.
 
-see [this thread which coverts more elaborate macros, as well as simple ones](https://github.com/nortikin/sverchok/issues/1538)
+see [this thread which covers more elaborate macros, as well as simple ones](https://github.com/nortikin/sverchok/issues/1538)
 
 ![image](https://cloud.githubusercontent.com/assets/619340/25071250/9c8f10ba-22b2-11e7-9e95-87387a8693c0.png)
 
