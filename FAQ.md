@@ -20,7 +20,7 @@
 
 It can appear that the problem is in filesystem permissions. Try running Blender from an administrator account and install dependencies in this mode.
 
-Another possibility is to use a prepared archive with Python libraries, for Blender 2.91 https://disk.yandex.ru/d/ZX4_jPGMRUvP7Q or for Blender 2.92 https://disk.yandex.ru/d/CRUxCC4RshA3qg. just unzip the archive in C:\Program Files\Blender Foundation\Blender 2.91\2.91 (or *\2.92) These archives also include libraries for Sverchok-extra and Sverchok-open3d in addition to Pygalmesh, you also need to install Visual C++ 14.0 To connect the FreeCAD libraries, specify \Blender 2.**\2.**\python\lib\site-packages\conda-0.18.3\bin in the Sverchok settings.
+Another possibility is to use a prepared archive with Python libraries, for Blender 2.91 https://disk.yandex.ru/d/ZX4_jPGMRUvP7Q or for Blender 2.92 https://disk.yandex.ru/d/CRUxCC4RshA3qg. just unzip the archive in C:\Program Files\Blender Foundation\Blender 2.91\2.91 (or *\2.92) These archives also include libraries for Sverchok-extra and Sverchok-open3d in addition to Pygalmesh, you also need to install Visual C++ 14.0 To connect the FreeCAD libraries, specify \Blender 2.'**'\2.**\python\lib\site-packages\conda-0.18.3\bin in the Sverchok settings.
 
 This archive was tested to be working with Blender versions since 2.90 to 2.93. For 2.90, use the 2.91 archive, and for 2.93, use the 2.92 archive.
 
