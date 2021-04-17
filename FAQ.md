@@ -1,16 +1,17 @@
 ## What is difference between Sverchok and Geometry nodes?   
 
 ### Sverchok
-Sverchok is specialised tool for architects/designers including wide NURBS/spline/fields/solids nodes specific for CAD, CAM and also BIM design.
-Also additionally extensions for insolation/topology/IFC etc.
-Can output Gcode and SVG drawings to CNC workflow.
-Also teachable neuron node and genetic algorithm node.
-Specific list operations.
-Pulga physics.
-Power nodes as waffle, generative art (fractals by rules), folding structures, profile parametric xml-like node.
-CAD nodes.
-Extended analyse mesh stuff.
-Specific transform and spatial tools.
+
+- Sverchok is specialised tool for architects/designers including wide NURBS/spline/fields/solids nodes specific for CAD, CAM and also BIM design.
+- Also additionally extensions for insolation/topology/IFC etc.
+- Can output GCode and SVG drawings to CNC workflow.
+- Also teachable neuron node and genetic algorithm node.
+- Specific list operations.
+- Pulga physics.
+- Power nodes as waffle, generative art (fractals by rules), folding structures, profile parametric "boosted" SVG-like node.
+- CAD nodes.
+- Extended mesh analyses features.
+- Specific transform and spatial tools.
 
 ### Geometry Nodes
 Geometry nodes is modifier ATM. Node-based modifier.
