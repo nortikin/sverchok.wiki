@@ -2,7 +2,7 @@
 
     $ /path/to/blender/2.xx/python/bin/python3.7m -m pip install -U open3d
 
-The following node becomes available:
+The following nodes become available:
 
 * [O3D][15]:
 
