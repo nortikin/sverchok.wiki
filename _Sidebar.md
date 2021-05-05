@@ -10,6 +10,7 @@
      * [PyMcubes](PyMcubes)
      * [GeomDL](GeomDL)
      * [FreeCAD](FreeCAD)
+     * [Open3D](Open3D)
   - [Sverchok for Blender 2.8x Release Notes](Sverchok-for-Blender-2.8x-Release-Notes)
   - [Sverchok for Blender 2.79 Installation](Sverchok-for-Blender-2.79-installation)
   - [Interface overview](interface-overview)
