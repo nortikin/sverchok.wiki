@@ -31,7 +31,7 @@ In one way it already is (from Sverchok to Blender). The best way for Sverchok a
 - Blender full integration.
 
 First is already is python addon with easy installation. But extra addons for sverchok have dependencies needed to to their job. It is hard sometime to make it work, so Ladybug and IFc and Open3D and extra addons separated for now.     
-Second needs Sverchok to be rewrited. In delayed future we can rewrite Sverchok on C++ code and integrate as patch for Blender. But not today! At the time extra sverchok addons can be never embedded to Blender. FreeCAD integration needs some steps and supporting this stuff is complicated. So, part of Sverchok always will be separated.   
+Second needs Sverchok to be rewrited. In delayed future we can rewrite Sverchok on C++ code and integrate as patch for Blender. But not today! (2021) At the time extra sverchok addons can be never embedded to Blender. FreeCAD integration needs some steps and supporting this stuff is complicated. So, part of Sverchok always will be separated.   
 
 ***
 
