@@ -20,6 +20,7 @@
   - [FAQ](FAQ)
 - **Examples**:
   - [Profile Node Examples](Profile-node-examples)
+  - [Script Node Examples](Script-node-examples)
 - **For Developers**:
   - [Install Development version](Install-Development-version)
   - [Contributing](Contributing)
