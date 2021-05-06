@@ -9,7 +9,7 @@ The documentation can be found [here](), but it's a bit clinical and will make m
 
 ### Petal Sine
 
-Petal Sine was the first ever script written in ScriptNodeLite and I think it shows how to setup a node.
+Petal Sine was the first ever script written in ScriptNodeLite it shows how to setup a moderately useful node.
 
 ```python
 """
