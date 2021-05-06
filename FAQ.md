@@ -21,6 +21,22 @@
 - Mainly it operates with mesh;
 - No needed such tools as Sverchok has, because occuracy and sort of CAD not needed for artist (main community).
 
+***
+
+## Will Sverchok be integrated to Blender?
+
+In some way it already is. The best way for Sverchok - easy installation. There are two ways:
+
+- python addon;
+- Blender full integration.
+
+First is already is python addon with easy installation.  
+Second needs Sverchok to be rewrited.  
+
+In delayed future we can rewrite Sverchok on C++ code and integrate as patch for Blender. But not today!
+
+***
+
 ## I can't install dependencies on Windows
 
 It can appear that the problem is in filesystem permissions. Try running Blender from an administrator account and install dependencies in this mode.
@@ -31,9 +47,13 @@ This archive was tested to be working with Blender versions since 2.90 to 2.93. 
 
 If you experience some problems with use of this Zip archive, please report them in a github issue.
 
+***
+
 ## I can't install dependencies on Linux, while using Blender installed from Snap
 
 Snap creates readonly file system, so you can't put depencencies into it. The only way known to work reliably is to not use Blender from Snap for Sverchok, if you want to use depencencies. The recommended way is to just download Blender's `tar.xz` from blender.org and unpack it.
+
+***
 
 ## Pip install says that the package is already installed, but Sverchok can't see it
 
@@ -52,6 +72,8 @@ This time you should see that pip is actually installing package.
 ### Other troubles with pip
 If you admit some kind of errors with pip, you can try:      
 Wipe all versions of pip from `2.90\python\lib\site-packages` and then run `2.90\python\bin> ./python.exe -m ensurepip -U`    
+
+***
 
 ## Gentoo installation
 
