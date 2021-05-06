@@ -7,9 +7,9 @@ it can:
 
 The documentation can be found [here](), but it's a bit clinical and will make more sense if you've explored some of the examples beforehand.
 
-### Sine Petal.
+### Petal Sine
 
-sine petal was the first ever script written in ScriptNodeLite and I think it shows how to setup a node.
+Petal Sine was the first ever script written in ScriptNodeLite and I think it shows how to setup a node.
 
 ```python
 """
