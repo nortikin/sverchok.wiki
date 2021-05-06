@@ -2,22 +2,24 @@
 
 ### Sverchok
 
-- Sverchok is specialised tool for architects/designers including wide NURBS/spline/fields/solids nodes specific for CAD, CAM and also BIM design.
-- Also additionally extensions for insolation/topology/IFC etc.
-- Can output GCode and SVG drawings to CNC workflow.
-- Also teachable neuron node and genetic algorithm node.
-- Specific list operations.
-- Pulga physics.
-- Power nodes as waffle, generative art (fractals by rules), folding structures, profile parametric "boosted" SVG-like node.
-- CAD nodes.
-- Extended mesh analyses features.
+- Sverchok is specialised tool for architects/designers including wide NURBS/spline/fields/solids nodes specific for CAD, CAM and also BIM design;
+- Also additionally extensions for insolation/topology/IFC etc;
+- Can output GCode and SVG drawings to CNC workflow;
+- Also teachable neuron node and genetic algorithm node;
+- Specific list operations;
+- Pulga physics;
+- Power nodes as waffle, generative art (fractals by rules), folding structures, profile parametric "boosted" SVG-like node;
+- CAD nodes;
+- Extended mesh analyses features;
 - Specific transform and spatial tools.
 
 ### Geometry Nodes
 
-- Geometry nodes is currently a Node Based modifier.
-- It can be extended to Everything nodes as soon as Blender core permits it.
-- Aim of GN EN is modelling/animation/artistic stuff.
+- Geometry nodes is currently a Node Based modifier;
+- It can be extended to Everything nodes as soon as Blender core permits it;
+- Aim of GN EN is modelling/animation/artistic stuff;
+- Mainly it operates with mesh;
+- No needed such tools as Sverchok has, because occuracy and sort of CAD not needed for artist (main community).
 
 ## I can't install dependencies on Windows
 
