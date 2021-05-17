@@ -1,7 +1,7 @@
 - **For Users**:
-  - [Web resources about Sverchok](Resources)
   - [Installation](Installation)
   - [Interface overview](interface-overview)
+  - [Web resources about Sverchok](Resources)
   - [Set up GitHub account for exporting node trees from Sverchok](Set-up-GitHub-account-for-exporting-node-trees-from-Sverchok)
   - [Custom Defaults](Custom-Defaults)
   - [Sverchok Extensions](Sverchok-Extensions)
