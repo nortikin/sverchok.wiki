@@ -1,4 +1,5 @@
 - **For Users**:
+  - [Installation](Installation)
   - [Web resources about Sverchok](Resources)
   - [Dependencies and their installation](Dependencies)
      * [Simple dependencies](Simple-dependencies)
