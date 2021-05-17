@@ -2,10 +2,12 @@
   - [Installation](Installation)
   - [Interface overview](interface-overview)
   - [Web resources about Sverchok](Resources)
+  - [FAQ](FAQ)
+
+- **Customisation**:
   - [Set up GitHub account for exporting node trees from Sverchok](Set-up-GitHub-account-for-exporting-node-trees-from-Sverchok)
   - [Custom Defaults](Custom-Defaults)
   - [Sverchok Extensions](Sverchok-Extensions)
-  - [FAQ](FAQ)
   - [Dependencies and their installation](Dependencies)
      * [Simple dependencies](Simple-dependencies)
      * [PIP](PIP)
@@ -17,12 +19,15 @@
      * [GeomDL](GeomDL)
      * [FreeCAD](FreeCAD)
      * [Open3D](Open3D)
-  - [Sverchok for Blender 2.8x Release Notes](Sverchok-for-Blender-2.8x-Release-Notes)
-  - [Sverchok for Blender 2.79 Installation](Sverchok-for-Blender-2.79-installation)
 
 - **Examples**:
   - [Profile Node Examples](Profile-node-examples)
   - [Script Node Examples](Script-node-examples)
+
+- **Versions**:
+  - [Sverchok for Blender 2.8x Release Notes](Sverchok-for-Blender-2.8x-Release-Notes)
+  - [Sverchok for Blender 2.79 Installation](Sverchok-for-Blender-2.79-installation)
+
 - **For Developers**:
   - [Install Development version](Install-Development-version)
   - [Contributing](Contributing)
