@@ -14,9 +14,6 @@ canvas.add_rect(x, y, w, h, rgb_color)
 canvas.add_data(verts, colors, indices)
 
 geom = canvas.compile()
-verts = geom.verts
-tris = geom.tris
-indices = geom.indices
 
 # then you can pass all shapes in one go to the batch draw.
 batch = batch_for_shader(shader, 'TRIS', {"pos": geom.vectors, "color": geom.vertex_colors}, indices=geom.indices)
