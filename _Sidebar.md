@@ -37,5 +37,5 @@
   - [Sverchok Node Tutorial](Sverchok-Node-Tutorial)
     - [High-level node howto](HighLevelNode)
     - [Details](LowLevelNodeDetails)
-
+  - [ShaderLib2D](ShaderLib2D)
 
