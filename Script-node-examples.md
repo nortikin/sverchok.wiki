@@ -6,7 +6,7 @@ it can:
 - Interact with other nodes or other parts of Blender, as a function of any imaginable input.
 
 Here's a collection of [SNLite scripts](https://github.com/nortikin/sverchok/issues?q=is%3Aissue+label%3A%22snlite+script%22+is%3Aclosed) discussed and presented in the Sverchok issue tracker, useful reading if you get stuck.
-The documentation can be found [here](), but it's a bit clinical and will make more sense if you've explored some of the examples beforehand.
+The documentation can be found [here](https://github.com/nortikin/sverchok/blob/master/docs/nodes/script/script1_lite.rst), but it's a bit clinical and will make more sense if you've explored some of the examples beforehand.
 
 ### Petal Sine
 
