@@ -30,4 +30,8 @@ $BLENDER -b --addons sverchok --python utils/testing.py
 
 ## testing.py
 
-This is where we define all tests of geometry, list matching, import, export, loading .blends .
+This is where we define all tests of
+- geometry functions
+- utility functions (list matching, repeating, spreading..)
+- import, export, loading .blends
+- etc,.
