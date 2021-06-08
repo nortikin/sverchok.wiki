@@ -30,9 +30,10 @@ $BLENDER -b --addons sverchok --python utils/testing.py
 
 ## testing.py
 
-This is where we define all tests of
+This is where we define all tests:
 - testing if each node has documentation, and displaying the list of nodes that do not have manual entires.
 - geometry functions
+- socket caching
 - utility functions (list matching, repeating, spreading..)
 - import, export, loading .blends
 - etc,.
