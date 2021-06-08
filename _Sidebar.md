@@ -37,5 +37,6 @@
   - [Sverchok Node Tutorial](Sverchok-Node-Tutorial)
     - [High-level node howto](HighLevelNode)
     - [Details](LowLevelNodeDetails)
+  - [test-sverchok.yml](test-sverchok.yml CI)
   - [ShaderLib2D](ShaderLib2D)
 
