@@ -26,7 +26,7 @@ $BLENDER -b --addons sverchok --python utils/testing.py
 ```
 - start blender in background mode
 - enable sverchok
-- execute sverchok/utils/testing.py
+- execute `sverchok/utils/testing.py`
 
 ## testing.py
 
