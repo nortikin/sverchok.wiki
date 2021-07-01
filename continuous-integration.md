@@ -1,5 +1,5 @@
 We use Github actions to trigger a set of tests of the sverchok code base after a commit to any Sverchok branch.
-The actions are described in https://github.com/nortikin/sverchok/blob/vstable10/.github/workflows/test-sverchok.yml and involve
+The actions are described in https://github.com/nortikin/sverchok/blob/master/.github/workflows/test-sverchok.yml and involve
 
 ## test-sverchok.yml
 
