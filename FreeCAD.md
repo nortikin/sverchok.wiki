@@ -32,5 +32,5 @@ Follow the [recipe at FreeCAD Web][20]
 
 While it is ```activated``` type ```which freecad``` and use this path for the sverchok FreeCad lib path in Preferences. Don't forget to press 'Set Path' before closing the dialog. Restart Blender to take effect.
 
-[17]: https://github.com/FreeCAD/FreeCAD/releases/download/0.19_pre/FreeCAD_0.19.23323-Win-Conda_vc14.x-x86_64.7z
+[17]: https://yadi.sk/d/NhCrTKi3nIgTXA
 [20]: https://forum.freecadweb.org/viewtopic.php?f=42&t=46144&start=10#p397181
