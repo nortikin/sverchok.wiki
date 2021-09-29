@@ -14,6 +14,7 @@ One thing you will have to install anyway if you want to use these external libr
 - [GeomDL](GeomDL)
 - [FreeCAD](FreeCAD)
 - [Open3D](Open3D)
+- [SDF](SDF-library)
 
 
 # Side extending packages
