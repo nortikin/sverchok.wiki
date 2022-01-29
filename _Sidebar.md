@@ -26,6 +26,7 @@
   - [Script Node Examples](Script-node-examples)
 
 - **Versions**:
+  - [Sverchok 1.0 Release](https://github.com/nortikin/sverchok/releases/tag/v1.0.0)
   - [Sverchok for Blender 2.8x Release Notes](Sverchok-for-Blender-2.8x-Release-Notes)
   - [Sverchok for Blender 2.79 Installation](Sverchok-for-Blender-2.79-installation)
 
