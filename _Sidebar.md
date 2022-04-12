@@ -17,9 +17,9 @@
      * [Circlify](Circlify)
      * [PyMcubes](PyMcubes)
      * [GeomDL](GeomDL)
-     * [FreeCAD](FreeCAD)
-     * [ArchiCAD](ArchiCAD)
-     * [Renga](Renga)
+     * [FreeCAD BIM](FreeCAD)
+     * [ArchiCAD BIM](ArchiCAD)
+     * [Renga BIM](Renga)
      * [Open3D](Open3D)
      * [SDF](SDF-library)
 
