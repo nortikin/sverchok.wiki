@@ -13,6 +13,8 @@ One thing you will have to install anyway if you want to use these external libr
 - [PyMcubes](PyMcubes)
 - [GeomDL](GeomDL)
 - [FreeCAD](FreeCAD)
+- [ArchiCAD](ArchiCAD)
+- [Renga](Renga)
 - [Open3D](Open3D)
 - [SDF](SDF-library)
 
