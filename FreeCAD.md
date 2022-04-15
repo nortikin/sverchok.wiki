@@ -1,6 +1,6 @@
 # Install FreeCAD py3lib 
 
-You have to use FreeCAD of version 0.18 (0.19 could not work).
+You have to use FreeCAD of version 0.18 (0.19 could not work (0.20 it alpha)).
 
 ### Linux:  
 
@@ -19,11 +19,12 @@ Note that in Ubuntu there is a [bug](https://bugs.launchpad.net/ubuntu/+source/f
 
 ### Windows: 
 
-Download and install [FreeCAD for Windows][17]
+Download and install Freecad with python 3.7.3 [FreeCAD][17]
+Or for Blender 3.10 download python 3.9 libs [pylib 3.9][42]
 
 Add sverchok freecad-python3-lib path:  
 
-    ...\conda-0.18.3\bin  
+    ...\bin  
 
 ### MacOS
 The current version of FreeCAD has a different version of Python (3.8) so you must use ```conda-forge``` to retrieve a version compiled against Python 3.7.
@@ -34,3 +35,4 @@ While it is ```activated``` type ```which freecad``` and use this path for the s
 
 [17]: https://yadi.sk/d/NhCrTKi3nIgTXA
 [20]: https://forum.freecadweb.org/viewtopic.php?f=42&t=46144&start=10#p397181
+[42]: https://disk.yandex.com/d/Pya1jOcRPyBU-Q
