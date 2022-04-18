@@ -19,9 +19,9 @@ Note that in Ubuntu there is a [bug](https://bugs.launchpad.net/ubuntu/+source/f
 
 ### Windows:  
 
-Download and install Freecad with python 3.7.3 [FreeCAD][17]   
+For Blender 2.93 download and install/unzip Freecad with python 3.7.3 libs [pylib 3.7][17]   
 Or for Blender 3.10 download python 3.9 libs [pylib 3.9][42]   
-Or for Blender 3.10 download python 3.9.12 libs [pylib 3.9.12][43]   
+Or for Blender 3.10 download and install/unzip FreeCAD with python 3.9.12 libs [pylib 3.9.12][43]   
    
 Add sverchok freecad-python3-lib path:    
 
