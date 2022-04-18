@@ -21,6 +21,7 @@ Note that in Ubuntu there is a [bug](https://bugs.launchpad.net/ubuntu/+source/f
 
 Download and install Freecad with python 3.7.3 [FreeCAD][17]   
 Or for Blender 3.10 download python 3.9 libs [pylib 3.9][42]   
+Or for Blender 3.10 download python 3.9.12 libs [pylib 3.9.12][43]   
    
 Add sverchok freecad-python3-lib path:    
 
@@ -36,3 +37,4 @@ While it is ```activated``` type ```which freecad``` and use this path for the s
 [17]: https://yadi.sk/d/NhCrTKi3nIgTXA
 [20]: https://forum.freecadweb.org/viewtopic.php?f=42&t=46144&start=10#p397181
 [42]: https://disk.yandex.com/d/Pya1jOcRPyBU-Q
+[43]: https://disk.yandex.com/d/jeIrD4k1MIy73g
