@@ -19,15 +19,27 @@ Note that in Ubuntu there is a [bug](https://bugs.launchpad.net/ubuntu/+source/f
    
 ### Windows:  
 
+For Blender 2.93 to 3.1.0 :
+
 1. Download    
 
     For Blender 2.93 download and install/unzip Freecad with python 3.7.3 libs [pylib 3.7][17]   
-    Or for Blender 3.10 download python 3.9 libs [pylib 3.9][42]   
-    Or for Blender 3.10 download and install/unzip FreeCAD with python 3.9.12 libs [pylib 3.9.12][43]   
+    Or for Blender 3.1.0 download python 3.9 libs [pylib 3.9][42]   
+    Or for Blender 3.1.0 download and install/unzip FreeCAD with python 3.9.12 libs [pylib 3.9.12][43]
 
 2. In Sverchok preferences dialog, in the `FreeCAD python path` field, enter freecad-python3-lib path that ends with `...\bin` and press the `Set Path` button.   
 
-3. Restart Blender.   
+3. Restart Blender.  
+
+For Blender 3.2.0 :
+
+1. Download [miniconda](https://docs.conda.io/en/latest/miniconda.html)
+2. Open Anaconda Prompt (miniconda3)
+3. Navigate within the prompt to where you want your FreeCad library to be installed
+4. Run `conda create -p fc_env freecad python=3.10 --copy -y -c freecad/label/dev -c conda-forge`
+5. Within Blender, in Sverchok add-on settings, Extra Nodes tab, FreeCAD python path field, enter `your_path\fc_env\Library\bin`, where `your_path` is the path to where you executed step 4.
+6. Press the Set Path button next to the field
+7. Restart Blender
 
 ### MacOS  
 The current version of FreeCAD has a different version of Python (3.8) so you must use ```conda-forge``` to retrieve a version compiled against Python 3.7.   
