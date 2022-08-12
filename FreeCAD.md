@@ -2,6 +2,8 @@
 
 You have to use FreeCAD of version 0.18 (0.19 could not work (0.20 it alpha)).
 
+See also: [FreeCAD's wiki page about Sverchok/FreeCAD integration][44].
+
 ### Linux:  
 
 1. Install FreeCAD (or just it's libraries, that will be enough):
@@ -52,3 +54,4 @@ The current version of FreeCAD has a different version of Python (3.8) so you mu
 [20]: https://forum.freecadweb.org/viewtopic.php?f=42&t=46144&start=10#p397181
 [42]: https://disk.yandex.com/d/Pya1jOcRPyBU-Q
 [43]: https://disk.yandex.com/d/jeIrD4k1MIy73g
+[44]: https://wiki.freecadweb.org/BlenderSverchokAddonSetup
