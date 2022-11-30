@@ -9,3 +9,5 @@ External Blender Add-ons that expand Sverchok Capabilities:
 - [IFC Nodes](https://github.com/IfcOpenShell/IfcOpenShell/tree/v0.6.0/src/ifcsverchok):  IFC is schema for architects BIM model to be shared. All significant BIM software supports IFC import/export. [Also here](https://blenderbim.org/download.html) (Alpha State)
 
 - [Topology nodes](https://github.com/wassimj/topologicsverchok): geometry topology generating and analyzing with microsoft library used. (Alpha State)
+
+- [Mega-Polis](https://github.com/victorcalixto/mega-polis): Data-Driven Urban Design Toolkit. Urban research and analitic toolset.
