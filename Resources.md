@@ -40,6 +40,7 @@ YouTube channels:
 - [CodePlastic channel](https://www.youtube.com/channel/UCDLYqkCYi_l3cNWnYMkBLxA)
 - [Portnov's channel](https://www.youtube.com/channel/UCYtA-8z7HzZsIFyZ6dA3R0g)
 - [Maksim Romanko's channel](https://www.youtube.com/channel/UCuxdcJziJbeMVCw4hkdKEVg) (currently in Russian only)
+- [vkter's channel](https://www.youtube.com/@vkter5437)
 
 Random YouTube videos:
 - https://www.youtube.com/watch?v=46AhG7WtS9I
