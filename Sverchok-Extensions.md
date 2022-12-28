@@ -11,3 +11,5 @@ External Blender Add-ons that expand Sverchok Capabilities:
 - [Topology nodes](https://github.com/wassimj/topologicsverchok): geometry topology generating and analyzing with microsoft library used. (Alpha State)
 
 - [Mega-Polis](https://github.com/victorcalixto/mega-polis): Data-Driven Urban Design Toolkit. Urban research and analitic toolset.
+
+- [Sverchok-Bmesh](https://github.com/vkter/Sverchok-Bmesh): Bmesh nodes separated to addon for sverchok.
