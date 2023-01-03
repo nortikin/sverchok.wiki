@@ -34,6 +34,8 @@ Galleries with screenshots + zips. Approach to learn on examples is the best:
 YouTube channels:
 
 - [Official channel](https://www.youtube.com/channel/UCNcvu4xtUVecKZ5si0YOgOg) (currently in Russian and poorly English)
+- [Erindale's Sverchok playlist](https://www.youtube.com/watch?v=H_CG7CVmjog&list=PLVm7O9OzjT6Gacl6Ag1JAySU2tXMUGGMp)
+  - You can be also interested in [Erindale's course on Sverchok](https://www.futurly.com/courses/Blender-Parametric-61fcf2590cf21882c1456a0f)
 - [Jimmy Gunawan's channel](https://www.youtube.com/channel/UC7ED1eB6DET3fPOWxcDJ1lw). It contains a lot of materials, although most of them are more like showcases, than tutorials.
 - [3drwny channel](https://www.youtube.com/channel/UCiVN2THC2OUZwMlMgLCf1wQ)
 - [Durman's channel](https://www.youtube.com/channel/UCG0X2w4SETBI745pGK_Zccg)
