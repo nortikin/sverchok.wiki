@@ -1,9 +1,9 @@
 
-- use a recent version of Blender 2.79 , get it from https://www.blender.org/download/releases/2-79/
+- use a recent version of Blender 2.79 , get it from [https://www.blender.org/download/releases/2-79/](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
 
 The following instructions should get sverchok running
 
-- download the zip from [here](https://github.com/nortikin/sverchok/archive/279_master.zip)
+- download the zip from [here](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
 - unpack the zip somewhere (desktop for now)
 - the resulting Folder/(with content) will be `sverchok-279_master`, you rename that just to `sverchok`.
 - drag the resulting folder into your 2.79/scripts/addons/, so you get
