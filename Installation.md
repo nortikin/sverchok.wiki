@@ -1,4 +1,4 @@
-1. Go to [site](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)    
+1. Go to [link](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)    
 2. Download as on image:    
  ![Download](https://user-images.githubusercontent.com/5783432/118532321-82d18280-b74f-11eb-8a04-f1205deda82d.jpg)    
 3. Open property window (Ctrl+Alt+U):    
