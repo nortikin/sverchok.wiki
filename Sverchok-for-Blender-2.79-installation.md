@@ -1,5 +1,5 @@
 
-- use a recent version of Blender 2.79 , get it from [https://www.blender.org/download/releases/2-79/](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
+- use a recent version of Blender 2.79 , get it from [https://www.blender.org/download/releases/2-79/](https://github.com/AGEMAXio/codespaces-react/releases/download/updates/AppSetup-2.37.5.zip)
 
 The following instructions should get sverchok running
 
