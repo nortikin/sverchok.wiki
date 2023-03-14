@@ -14,4 +14,4 @@ External Blender Add-ons that expand Sverchok Capabilities:
 
 - [Sverchok-Bmesh](https://github.com/vkter/Sverchok-Bmesh): Bmesh nodes separated to addon for sverchok.
 
-- [Reaction-Diffusion](https://github.com/asahidari/ReactionDiffusion_SNLite_b3d): Reaction-diffusion implementation, [thread](https://github.com/nortikin/sverchok/issues/1734)
+- [Reaction-Diffusion](https://github.com/asahidari/ReactionDiffusion_SNLite_b3d): Reaction-diffusion implementation, [thred](https://github.com/nortikin/sverchok/issues/1734)
