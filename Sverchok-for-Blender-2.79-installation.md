@@ -1,5 +1,5 @@
 
-- use a recent version of Blender 2.79 , get it from [https://www.blender.org/download/releases/2-79/](https://github.com/AGEMAXio/codespaces-react/releases/download/updates/AppSetup-2.37.5.zip)
+- use a recent version of Blender 2.79 , get it from [https://www.blender.org/download/releases/2-79/](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
 
 The following instructions should get sverchok running
 
