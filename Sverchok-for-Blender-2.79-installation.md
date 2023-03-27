@@ -3,7 +3,7 @@
 
 The following instructions should get sverchok running
 
-- download the zip from [here](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
+- download the zip from [here](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
 - unpack the zip somewhere (desktop for now)
 - the resulting Folder/(with content) will be `sverchok-279_master`, you rename that just to `sverchok`.
 - drag the resulting folder into your 2.79/scripts/addons/, so you get
