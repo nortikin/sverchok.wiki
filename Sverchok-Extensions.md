@@ -4,7 +4,7 @@ External Blender Add-ons that expand Sverchok Capabilities:
 
 - [Sverchok-Open3d](https://github.com/vicdoval/sverchok-open3d): Point Cloud and Triangle Mesh nodes.
 
-- [Ladybug Tools](https://github.com/ladybug-tools/ladybug-blender): Ladybug is a Python library to load, analyze and modify EnergyPlus Weather files (epw). (Alpha State)
+- [Ladybug Tools](https://github.com/ladybug-tools/ladybug-blender): Ladybug is a Python library to load, analyze and modify EnergyPlus Weather files (epw). ([latest build](https://github.com/Andrej730/ladybug-blender/releases/tag/ladybug-blender-240515)) (Alpha State)
 
 - [IFC Nodes](https://github.com/IfcOpenShell/IfcOpenShell/tree/v0.6.0/src/ifcsverchok):  IFC is schema for architects BIM model to be shared. All significant BIM software supports IFC import/export. [Also here](https://blenderbim.org/download.html) (Alpha State)
 
