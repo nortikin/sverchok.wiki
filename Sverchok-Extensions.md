@@ -12,6 +12,6 @@ External Blender Add-ons that expand Sverchok Capabilities:
 
 - [Mega-Polis](https://github.com/victorcalixto/mega-polis): Data-Driven Urban Design Toolkit. Urban research and analitic toolset.
 
-- [Sverchok-Bmesh](https://github.com/vkter/Sverchok-Bmesh): Bmesh nodes separated to addon for sverchok.
+- [Sverchok-Bmesh](https://github.com/nortikin/Sverchok-Bmesh): Bmesh nodes separated to addon for sverchok.
 
 - [Reaction-Diffusion](https://github.com/asahidari/ReactionDiffusion_SNLite_b3d): Reaction-diffusion implementation, [thred](https://github.com/nortikin/sverchok/issues/1734)
