@@ -4,7 +4,7 @@
 
 - Sverchok is specialised tool for architects/designers including wide NURBS/spline/fields/solids nodes specific for CAD, CAM and also BIM design;
 - Also additionally extensions for insolation/topology/IFC etc;
-- Can output GCode and SVG drawings to CNC workflow;
+- Can output GCode and SVG, DXF drawings to CNC workflow, BREP, XLS, other formats;
 - Also teachable neuron node and genetic algorithm node;
 - Specific list operations;
 - Pulga physics;
