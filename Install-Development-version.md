@@ -15,7 +15,7 @@ $ ln -s ~/src/sverchok ~/.config/blender/${BLENDER_VERSION}/scripts/addons/
 > cmd
 > cd /d d:\
 > cd d:\%YOUR_FOLDER%
-> git clone https://github.com/nortikin/sverchok
+> git clone https://github.com/nortikin/sverchok.git
 > mkdir -p "C:\users\%username%\AppData\Roaming\Blender Foundation\Blender\%BLENDER_VERSION%\scripts\addons\"
 > mklink "d:\%YOUR_FOLDER%\sverchok" "C:\users\%username%\AppData\Roaming\Blender Foundation\Blender\%BLENDER_VERSION%\scripts\addons\"
 ```
