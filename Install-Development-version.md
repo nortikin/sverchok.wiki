@@ -8,14 +8,14 @@ $ mkdir -p ~/.config/blender/${BLENDER_VERSION}/scripts/addons/
 $ ln -s ~/src/sverchok ~/.config/blender/${BLENDER_VERSION}/scripts/addons/
 ```
 
-#### For Vindovs OS please, not use C:\\ drive. with D:\\%YOUR_FOLDER% and %BLENDER_VERSION%:
+#### For Windows OS please, not use C:\\ drive. with D:\\%YOUR_FOLDER% and %BLENDER_VERSION%:
 **!!With administrator rights!!**
 
 ```
 > cmd
-> d:
+> cd /d d:\
 > cd d:\%YOUR_FOLDER%
-> git clone git@github.com:nortikin/sverchok.git
+> git clone https://github.com/nortikin/sverchok
 > mkdir -p "C:\users\%username%\AppData\Roaming\Blender Foundation\Blender\%BLENDER_VERSION%\scripts\addons\"
 > mklink "d:\%YOUR_FOLDER%\sverchok" "C:\users\%username%\AppData\Roaming\Blender Foundation\Blender\%BLENDER_VERSION%\scripts\addons\"
 ```
