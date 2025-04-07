@@ -1,5 +1,5 @@
 ### To install Sverchok the way you can develop it, test, and work with Github. 
-## For UNIX-type OS with directory ~/src and ${BLENDER_VERSION}:
+#### For UNIX-type OS with directory ~/src and ${BLENDER_VERSION}:
 
 ```
 $ cd src/
@@ -8,7 +8,7 @@ $ mkdir -p ~/.config/blender/${BLENDER_VERSION}/scripts/addons/
 $ ln -s ~/src/sverchok ~/.config/blender/${BLENDER_VERSION}/scripts/addons/
 ```
 
-## For Vindovs OS please, not use C:\\ drive. with D:\\%YOUR_FOLDER% and %BLENDER_VERSION%:
+#### For Vindovs OS please, not use C:\\ drive. with D:\\%YOUR_FOLDER% and %BLENDER_VERSION%:
 **!!With administrator rights!!**
 
 ```
