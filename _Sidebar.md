@@ -3,6 +3,7 @@
   - [Interface overview](interface-overview)
   - [Web resources about Sverchok](Resources)
   - [FAQ](FAQ)
+  - [Splash screen](https://github.com/nortikin/sverchok_splash_screen)
 
 - **Customisation**:
   - [Set up GitHub account for exporting node trees from Sverchok](Set-up-GitHub-account-for-exporting-node-trees-from-Sverchok)
