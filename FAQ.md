@@ -73,6 +73,14 @@ Wipe all versions of pip from `2.90\python\lib\site-packages` and then run `2.90
 
 ***
 
+## After update/modify Sverchok it not loaded/glitch/missing subaddons
+
+If you making reinstallation or modification or download complete zip of blender with sverchok, there could be missing loading order.
+Loading happening in normal life Sverchok first, than Sverchok-extra etc, that cannot be launched w/o Sverchok.
+Solution is uncheck all sverchok addons pull, including ladybug, megapolis, topologic. And than again check step by step starting from Sverchok.
+
+***
+
 ## Gentoo installation
 
   - [Installation on Gentoo-based systems](https://github.com/nortikin/sverchok/issues/3512)
