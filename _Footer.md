@@ -1,1 +1,1 @@
-Sverchok team | 2025
+Sverchok team | 2026
