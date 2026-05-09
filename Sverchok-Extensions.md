@@ -6,7 +6,7 @@ External Blender Add-ons that expand Sverchok Capabilities:
 
 - [Ladybug Tools](https://github.com/ladybug-tools/ladybug-blender): Ladybug is a Python library to load, analyze and modify EnergyPlus Weather files (epw). ([latest build](https://github.com/Andrej730/ladybug-blender/releases/tag/ladybug-blender-240515)) (Alpha State)
 
-- [IFC Nodes](https://github.com/IfcOpenShell/IfcOpenShell/tree/v0.6.0/src/ifcsverchok):  IFC is schema for architects BIM model to be shared. All significant BIM software supports IFC import/export. [Also here](https://blenderbim.org/download.html) (Alpha State)
+- [IFC Nodes](https://github.com/IfcOpenShell/IfcOpenShell/tags):  IFC is schema for architects BIM model to be shared. All significant BIM software supports IFC import/export. Look for latest tagged release called 'ifcsverchok-version'. Additionally you will need install extension Bonsai [Also here](https://bonsaibim.org/download.html) (Alpha State)
 
 - [Topology nodes](https://github.com/wassimj/topologicsverchok): geometry topology generating and analyzing with microsoft library used. (Alpha State)
 
